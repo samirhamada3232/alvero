@@ -1,0 +1,1202 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ALVERO — أزياء رجالية أوروبية عصرية</title>
+  <meta name="description" content="ALVERO — أناقة لا تتبع الموضة… بل تصنعها. قصّات أوروبية دقيقة وخامات طبيعية مختارة." />
+  <meta property="og:title" content="ALVERO — Premium Menswear" />
+  <meta property="og:description" content="قصّات أوروبية دقيقة، خامات طبيعية مختارة، وتفاصيل صُممت لتدوم." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://samirhamada3232.github.io/alvero/" />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1617137968427-85924c800a22?auto=format&fit=crop&w=1200&q=85" />
+  <meta property="og:locale" content="ar_EG" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="theme-color" content="#20201E" />
+  <link rel="canonical" href="https://samirhamada3232.github.io/alvero/" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%2320201E'/%3E%3Ctext x='50' y='70' font-size='62' font-family='Georgia,serif' fill='%23F2EFE9' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@300;400;500;600;700&family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --black: #20201E;
+      --ivory: #F2EFE9;
+      --mocha: #9A8063;
+      --stone: #D9D3C9;
+      --white: #FFFFFF;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Alexandria', 'Inter', sans-serif;
+      background: var(--ivory);
+      color: var(--black);
+      line-height: 1.65;
+    }
+    [dir="ltr"] body { font-family: 'Inter', 'Alexandria', sans-serif; }
+    .brand-logo {
+      font-family: 'Cormorant Garamond', serif;
+      letter-spacing: 0.22em;
+      font-weight: 700;
+    }
+    h1, h2, h3, .serif-heading {
+      font-family: 'Alexandria', 'Playfair Display', sans-serif;
+    }
+    [dir="ltr"] h1, [dir="ltr"] h2, [dir="ltr"] .serif-heading {
+      font-family: 'Playfair Display', serif;
+    }
+    a { color: inherit; text-decoration: none; }
+    img { max-width: 100%; display: block; }
+    button, input, select, textarea { font-family: inherit; }
+
+    /* Announcement & Header */
+    .announcement {
+      background: var(--black);
+      color: var(--ivory);
+      text-align: center;
+      font-size: 12px;
+      padding: 9px 16px;
+      letter-spacing: 0.02em;
+    }
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(242, 239, 233, 0.96);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--stone);
+    }
+    .nav-wrap {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 14px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .nav-links {
+      display: flex;
+      gap: 22px;
+      font-size: 14px;
+      font-weight: 500;
+    }
+    .nav-links a:hover, .nav-links button:hover { color: var(--mocha); }
+    .nav-actions { display: flex; align-items: center; gap: 10px; }
+    .icon-btn {
+      background: transparent;
+      border: 1px solid var(--stone);
+      color: var(--black);
+      padding: 7px 12px;
+      font-size: 12px;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+    .icon-btn:hover { background: var(--black); color: var(--white); border-color: var(--black); }
+    .btn-primary {
+      background: var(--black);
+      color: var(--white);
+      border: 1px solid var(--black);
+      padding: 12px 26px;
+      font-size: 14px;
+      font-weight: 500;
+      cursor: pointer;
+      transition: all 0.25s;
+    }
+    .btn-primary:hover { background: var(--mocha); border-color: var(--mocha); }
+    .btn-outline {
+      background: transparent;
+      color: var(--black);
+      border: 1px solid var(--black);
+      padding: 11px 24px;
+      font-size: 14px;
+      font-weight: 500;
+      cursor: pointer;
+      transition: all 0.25s;
+    }
+    .btn-outline:hover { background: var(--black); color: var(--white); }
+
+    /* Hero */
+    .hero {
+      max-width: 1280px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1.05fr 1fr;
+      min-height: 540px;
+      background: var(--white);
+      border-bottom: 1px solid var(--stone);
+    }
+    .hero-content {
+      padding: 64px 48px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 20px;
+    }
+    .eyebrow {
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--mocha);
+      font-weight: 600;
+    }
+    .hero h1 { font-size: clamp(28px, 4vw, 46px); line-height: 1.25; }
+    .hero p { font-size: 15px; color: #4A4A46; max-width: 480px; }
+    .hero-media {
+      background: var(--stone);
+      overflow: hidden;
+      min-height: 380px;
+    }
+    .hero-media img { width: 100%; height: 100%; object-fit: cover; }
+
+    /* Sections */
+    .container { max-width: 1280px; margin: 0 auto; padding: 56px 20px; }
+    .section-head {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      margin-bottom: 28px;
+      border-bottom: 1px solid var(--stone);
+      padding-bottom: 14px;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .section-head h2 { font-size: 26px; font-weight: 600; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 24px;
+    }
+    .card {
+      background: var(--white);
+      border: 1px solid var(--stone);
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.25s, border-color 0.25s;
+    }
+    .card:hover { transform: translateY(-3px); border-color: var(--mocha); }
+    .card-img {
+      aspect-ratio: 4/5;
+      overflow: hidden;
+      background: var(--stone);
+      position: relative;
+    }
+    .card-img img { width: 100%; height: 100%; object-fit: cover; }
+    .badge {
+      position: absolute;
+      top: 12px;
+      inset-inline-start: 12px;
+      background: var(--black);
+      color: var(--white);
+      font-size: 11px;
+      padding: 4px 10px;
+    }
+    .card-body { padding: 16px; display: flex; flex-direction: column; gap: 10px; flex: 1; }
+    .card-title { font-size: 15px; font-weight: 600; }
+    .price-row { display: flex; align-items: center; gap: 10px; font-size: 15px; font-weight: 600; }
+    .price-old { text-decoration: line-through; color: #7C7972; font-weight: 400; font-size: 13px; }
+    .card-actions { display: flex; gap: 8px; margin-top: auto; flex-wrap: wrap; }
+    .card-actions button { flex: 1; padding: 9px 10px; font-size: 12px; }
+
+    /* Filters */
+    .filter-bar {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 24px;
+    }
+    .filter-bar input, .filter-bar select {
+      padding: 10px 14px;
+      border: 1px solid var(--stone);
+      background: var(--white);
+      color: var(--black);
+      font-size: 13px;
+    }
+
+    /* LP Themes */
+    .lp-wrap { max-width: 1120px; margin: 0 auto; padding: 32px 20px 80px; }
+    .lp-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: start; }
+    .lp-theme-editorial { background: var(--ivory); color: var(--black); }
+    .lp-theme-atelier { background: #EAE4DA; color: var(--black); }
+    .lp-theme-urban { background: var(--black); color: var(--ivory); }
+    .lp-theme-urban .lp-box { background: #2B2B28; border-color: #3E3E3A; color: var(--ivory); }
+    .lp-box { background: var(--white); border: 1px solid var(--stone); padding: 24px; }
+    .swatches { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 8px; }
+    .swatch-btn {
+      padding: 7px 14px;
+      border: 1px solid var(--stone);
+      background: var(--white);
+      color: var(--black);
+      cursor: pointer;
+      font-size: 13px;
+    }
+    .swatch-btn.active { background: var(--black); color: var(--white); border-color: var(--black); }
+    .sticky-mobile-cta {
+      display: none;
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: var(--white);
+      border-top: 1px solid var(--stone);
+      padding: 12px 16px;
+      z-index: 35;
+    }
+
+    /* Modals & Drawers */
+    .backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(32, 32, 30, 0.55);
+      z-index: 60;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+    .backdrop.open { display: flex; }
+    .modal {
+      background: var(--white);
+      color: var(--black);
+      border: 1px solid var(--stone);
+      width: 100%;
+      max-width: 560px;
+      max-height: 90vh;
+      overflow-y: auto;
+      padding: 28px;
+      position: relative;
+    }
+    .modal-close {
+      position: absolute;
+      top: 14px;
+      inset-inline-end: 14px;
+      background: transparent;
+      border: 1px solid var(--stone);
+      padding: 4px 10px;
+      cursor: pointer;
+    }
+    .form-group { margin-bottom: 14px; }
+    .form-group label { display: block; font-size: 13px; font-weight: 500; margin-bottom: 6px; }
+    .form-group input, .form-group select, .form-group textarea {
+      width: 100%;
+      padding: 10px 12px;
+      border: 1px solid var(--stone);
+      background: var(--ivory);
+      font-size: 14px;
+    }
+
+    /* Admin Tables */
+    .admin-tabs { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 20px; border-bottom: 1px solid var(--stone); padding-bottom: 12px; }
+    table { width: 100%; border-collapse: collapse; background: var(--white); font-size: 13px; }
+    th, td { border: 1px solid var(--stone); padding: 10px; text-align: start; }
+    th { background: var(--black); color: var(--white); font-weight: 500; }
+
+    /* Footer */
+    footer {
+      background: var(--black);
+      color: var(--ivory);
+      padding: 48px 20px 28px;
+      margin-top: 40px;
+    }
+    .footer-grid {
+      max-width: 1280px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 28px;
+      padding-bottom: 28px;
+      border-bottom: 1px solid #3A3A36;
+    }
+    .toast {
+      position: fixed;
+      bottom: 24px;
+      inset-inline-start: 24px;
+      background: var(--black);
+      color: var(--white);
+      padding: 12px 20px;
+      font-size: 13px;
+      z-index: 80;
+      display: none;
+    }
+    .toast.show { display: block; }
+
+    @media (max-width: 900px) {
+      .hero { grid-template-columns: 1fr; }
+      .hero-content { padding: 36px 20px; }
+      .lp-grid { grid-template-columns: 1fr; }
+      .nav-links { display: none; }
+      .sticky-mobile-cta { display: block; }
+    }
+  </style>
+</head>
+<body>
+  <div id="pendingBar" style="display:none;background:#9A8063;color:#fff;text-align:center;font-size:13px;padding:10px 16px;">
+    <span id="pendingBarText"></span>
+    <button onclick="resumePending()" style="background:#fff;color:#20201E;border:none;padding:6px 14px;margin-inline-start:10px;font-size:12px;cursor:pointer;">كمّل الطلب</button>
+  </div>
+
+  <div class="announcement" id="announcementBar">شحن مجاني للطلبات فوق 2,500 ج.م • معاينة الأوردر قبل الاستلام • كود الخصم: ALVERO10</div>
+
+  <header>
+    <div class="nav-wrap">
+      <a href="#home" class="brand-logo" style="font-size:26px;">ALVERO</a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#home" data-i18n="nav_home">الرئيسية</a>
+        <a href="#shop" data-i18n="nav_shop">جميع المنتجات</a>
+        <a href="#track" data-i18n="nav_track">تتبع الطلب</a>
+        <a href="#contact" data-i18n="nav_contact">تواصل معنا</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="icon-btn" onclick="toggleLang()" id="langToggle">EN</button>
+        <button class="icon-btn" onclick="openCart()" id="cartBtn">السلة (0)</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="app"></main>
+
+  <footer>
+    <div class="footer-grid">
+      <div>
+        <div class="brand-logo" style="font-size:28px;margin-bottom:10px;">ALVERO</div>
+        <p style="font-size:13px;color:#CFCBC2;" data-i18n="footer_desc">علامة أزياء رجالية مستوحاة من الأناقة الأوروبية الحديثة. خامات مختارة وتفاصيل صُممت لتدوم.</p>
+      </div>
+      <div>
+        <h4 style="margin-bottom:10px;" data-i18n="footer_links">روابط سريعة</h4>
+        <div style="display:flex;flex-direction:column;gap:6px;font-size:13px;color:#CFCBC2;">
+          <a href="#home" data-i18n="nav_home">الرئيسية</a>
+          <a href="#shop" data-i18n="nav_shop">جميع المنتجات</a>
+          <a href="#track" data-i18n="nav_track">تتبع الطلب</a>
+          <a href="#contact" data-i18n="nav_contact">تواصل معنا</a>
+        </div>
+      </div>
+      <div>
+        <h4 style="margin-bottom:10px;" data-i18n="footer_policies">السياسات والدعم</h4>
+        <p style="font-size:13px;color:#CFCBC2;">استبدال مجاني خلال 14 يوم • الدفع عند الاستلام مع المعاينة</p>
+        <p id="footerWa" style="font-size:13px;color:#CFCBC2;margin-top:6px;"></p>
+      </div>
+    </div>
+    <p style="text-align:center;font-size:12px;color:#9A968E;margin-top:20px;">© 2026 ALVERO Menswear. All rights reserved.</p>
+  </footer>
+
+  <!-- Cart Modal -->
+  <div class="backdrop" id="cartBackdrop">
+    <div class="modal">
+      <button class="modal-close" onclick="closeModal('cartBackdrop')">✕</button>
+      <h3 style="margin-bottom:16px;" data-i18n="cart_title">سلة المشتريات</h3>
+      <div id="cartItems"></div>
+      <div id="cartFooter" style="margin-top:18px;border-top:1px solid var(--stone);padding-top:14px;"></div>
+    </div>
+  </div>
+
+  <!-- Direct COD Order Modal (Landing Pages & Checkout) -->
+  <div class="backdrop" id="orderBackdrop">
+    <div class="modal">
+      <button class="modal-close" onclick="closeModal('orderBackdrop')">✕</button>
+      <div id="orderFormWrap">
+      <h3 style="margin-bottom:12px;" data-i18n="order_title">إتمام الطلب — الدفع عند الاستلام</h3>
+      <div id="orderSummaryBox" style="background:var(--ivory);border:1px solid var(--stone);padding:12px;margin-bottom:14px;font-size:13px;"></div>
+      <form id="orderForm" onsubmit="submitDirectOrder(event)">
+        <div class="form-group">
+          <label data-i18n="lbl_name">الاسم الكامل *</label>
+          <input type="text" id="ordName" required />
+        </div>
+        <div class="form-group">
+          <label data-i18n="lbl_phone">رقم الهاتف المصري *</label>
+          <input type="tel" id="ordPhone" placeholder="01XXXXXXXXX" required />
+        </div>
+        <div class="form-group">
+          <label data-i18n="lbl_gov">المحافظة *</label>
+          <select id="ordGov" onchange="updateOrderTotals()"></select>
+        </div>
+        <div class="form-group">
+          <label data-i18n="lbl_addr">العنوان بالتفصيل *</label>
+          <textarea id="ordAddr" rows="2" required></textarea>
+        </div>
+        <div class="form-group">
+          <label data-i18n="lbl_coupon">كود الخصم (اختياري)</label>
+          <input type="text" id="ordCoupon" placeholder="ALVERO10" oninput="updateOrderTotals()" />
+        </div>
+        <div id="orderTotalBox" style="margin:12px 0;font-weight:600;font-size:14px;"></div>
+        <button type="submit" class="btn-primary" style="width:100%;" id="orderSubmitBtn" data-i18n="btn_confirm">تأكيد الطلب الآن</button>
+      </form>
+      </div>
+      <div id="orderDone" style="display:none;"></div>
+    </div>
+  </div>
+
+  <!-- Size Guide Modal -->
+  <div class="backdrop" id="sizeBackdrop">
+    <div class="modal">
+      <button class="modal-close" onclick="closeModal('sizeBackdrop')">✕</button>
+      <h3 style="margin-bottom:14px;" data-i18n="size_guide">دليل المقاسات</h3>
+      <table>
+        <thead><tr><th>المقاس</th><th>الصدر (سم)</th><th>الطول (سم)</th><th>الوزن التقريبي (كجم)</th></tr></thead>
+        <tbody>
+          <tr><td>S</td><td>92 - 96</td><td>68</td><td>55 - 65</td></tr>
+          <tr><td>M</td><td>98 - 102</td><td>70</td><td>66 - 76</td></tr>
+          <tr><td>L</td><td>104 - 108</td><td>72</td><td>77 - 88</td></tr>
+          <tr><td>XL</td><td>110 - 116</td><td>74</td><td>89 - 102</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script>
+    /* ============================================================
+       ALVERO — إعدادات المتجر (كل حاجة تتظبط من هنا)
+       ============================================================ */
+    const STORE = {
+      // رقم واتساب المتجر بالصيغة الدولية بدون + وبدون مسافات (مثال: 201012345678)
+      merchantWhatsApp: '',
+      // اختياري: رابط يستقبل الأوردرات (POST JSON) — لو فاضي، الأوردر بيروح واتساب بس
+      orderEndpoint: '',
+      // اختياري
+      email: '',
+      instagram: '',
+      cityAr: 'الإسكندرية',
+      cityEn: 'Alexandria',
+      freeShippingOver: 2500
+    };
+
+    const ADMIN_PIN = 'ALVERO2026';
+    const DEFAULT_PIN = ADMIN_PIN; // مستخدم في بيانات المتجر الافتراضية
+    const CART_KEY = 'alvero_cart_v1';
+    const ORDERS_KEY = 'alvero_orders_v1';
+    const PENDING_KEY = 'alvero_pending_v1';
+
+    const GOV_SHIPPING = {
+      'القاهرة': 60, 'الجيزة': 60, 'الإسكندرية': 70, 'الدلتا ومدن القناة': 80, 'الصعيد والبحر الأحمر': 95
+    };
+
+    const I18N = {
+      ar: {
+        nav_home: 'الرئيسية', nav_shop: 'جميع المنتجات', nav_track: 'تتبع الطلب', nav_contact: 'تواصل معنا', nav_admin: 'لوحة الإدارة',
+        hero_eyebrow: 'تشكيلة ALVERO الجديدة 2026',
+        hero_title: 'أناقة لا تتبع الموضة… بل تصنعها.',
+        hero_desc: 'قصّات أوروبية دقيقة، خامات طبيعية مختارة، وتفاصيل صُممت لتدوم.',
+        btn_shop: 'تسوق الآن', btn_buy: 'اشترِ الآن', btn_add: 'أضف للسلة', btn_lp: 'صفحة الهبوط',
+        cart_title: 'سلة المشتريات', order_title: 'إتمام الطلب — الدفع عند الاستلام',
+        lbl_name: 'الاسم الكامل *', lbl_phone: 'رقم الهاتف المصري *', lbl_gov: 'المحافظة *', lbl_addr: 'العنوان بالتفصيل *',
+        lbl_coupon: 'كود الخصم (اختياري)', btn_confirm: 'تأكيد الطلب الآن', size_guide: 'دليل المقاسات',
+        footer_desc: 'علامة أزياء رجالية مستوحاة من الأناقة الأوروبية الحديثة. خامات مختارة وتفاصيل صُممت لتدوم.',
+        footer_links: 'روابط سريعة', footer_policies: 'السياسات والدعم'
+      },
+      en: {
+        nav_home: 'Home', nav_shop: 'Shop All', nav_track: 'Track Order', nav_contact: 'Contact', nav_admin: 'Admin',
+        hero_eyebrow: 'ALVERO Collection 2026',
+        hero_title: 'Elegance that sets trends, never follows them.',
+        hero_desc: 'Precision European tailoring, natural curated fabrics, and timeless craftsmanship.',
+        btn_shop: 'Shop Now', btn_buy: 'Buy Now', btn_add: 'Add to Bag', btn_lp: 'Landing Page',
+        cart_title: 'Shopping Bag', order_title: 'Checkout — Cash on Delivery',
+        lbl_name: 'Full Name *', lbl_phone: 'Egyptian Phone Number *', lbl_gov: 'Governorate *', lbl_addr: 'Detailed Address *',
+        lbl_coupon: 'Promo Code (Optional)', btn_confirm: 'Confirm Order', size_guide: 'Size Guide',
+        footer_desc: 'Modern European-inspired luxury menswear designed for confidence and longevity.',
+        footer_links: 'Quick Links', footer_policies: 'Policies & Support'
+      }
+    };
+
+    const SEED_DB = {
+      adminPin: DEFAULT_PIN,
+      coupons: { ALVERO10: 0.10, WELCOME15: 0.15 },
+      products: [
+        {
+          id: 'p1', slug: 'tailored-wool-coat', nameAr: 'معطف صوف أوروبي فاخر', nameEn: 'Tailored Wool Overcoat',
+          category: 'معاطف', price: 2450, oldPrice: 2950, stock: 12, theme: 'atelier',
+          colors: ['أسود فحمي', 'بني موكا', 'بيج حجري'], sizes: ['S', 'M', 'L', 'XL'],
+          img: 'https://images.unsplash.com/photo-1544441893-675973e31985?auto=format&fit=crop&w=900&q=80',
+          descAr: 'معطف شتوي بقصّة أوروبية محددة وخامة صوف مخلوطة عالية الكثافة تمنحك دفئاً وحضوراً استثنائياً.',
+          descEn: 'Structured winter overcoat crafted from dense wool blend for timeless warmth and presence.',
+          lpViews: 142, lpOrders: 9, lpEnabled: true, lpHeadlineAr: 'دفء وفخامة أوروبية في قطعة واحدة', lpHeadlineEn: 'European warmth and luxury in one piece'
+        },
+        {
+          id: 'p2', slug: 'egyptian-cotton-shirt', nameAr: 'قميص قطن مصري فاخر', nameEn: 'Egyptian Cotton Shirt',
+          category: 'قمصان', price: 890, oldPrice: 1150, stock: 24, theme: 'editorial',
+          colors: ['أبيض نقي', 'كريمي', 'أسود فحمي'], sizes: ['S', 'M', 'L', 'XL'],
+          img: 'https://images.unsplash.com/photo-1596755094514-f87e34085b2c?auto=format&fit=crop&w=900&q=80',
+          descAr: 'قميص منسوج من القطن المصري طويل التيلة بلمسة حريرية ناعمة ومقاومة للتجعد طوال اليوم.',
+          descEn: 'Crisp long-staple Egyptian cotton shirt tailored for breathable all-day sophistication.',
+          lpViews: 210, lpOrders: 16, lpEnabled: true, lpHeadlineAr: 'القميص الأساسي الذي لا غنى عنه في خزانتك', lpHeadlineEn: 'The essential crisp shirt for every wardrobe'
+        },
+        {
+          id: 'p3', slug: 'minimal-heavy-hoodie', nameAr: 'هودي أوفر سايز ثقيل', nameEn: 'Minimal Heavyweight Hoodie',
+          category: 'كاجوال', price: 1190, oldPrice: 1450, stock: 18, theme: 'urban',
+          colors: ['أسود فحمي', 'بني موكا'], sizes: ['M', 'L', 'XL'],
+          img: 'https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=900&q=80',
+          descAr: 'هودي ميلتون تقيل 420 جرام بقصّة مريحة عصرية وتقفيل دقيق يناسب الإطلالات اليومية الراقية.',
+          descEn: '420 GSM heavyweight cotton fleece hoodie with clean minimalist lines.',
+          lpViews: 178, lpOrders: 12, lpEnabled: true, lpHeadlineAr: 'راحة فائقة بستايل أوروبي هادئ', lpHeadlineEn: 'Elevated comfort with minimalist urban lines'
+        },
+        {
+          id: 'p4', slug: 'pleated-trouser', nameAr: 'بنطلون بليسيه رسمي مريح', nameEn: 'Pleated Tailored Trousers',
+          category: 'بناطيل', price: 1050, oldPrice: 1300, stock: 15, theme: 'editorial',
+          colors: ['بيج حجري', 'أسود فحمي'], sizes: ['S', 'M', 'L', 'XL'],
+          img: 'https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?auto=format&fit=crop&w=900&q=80',
+          descAr: 'بنطلون بكسرات أمامية أنيقة ينسدل بانسيابية مع خصر مريح يجمع بين الرسمية والعملية.',
+          descEn: 'Relaxed pleated tailored trousers crafted to drape effortlessly from morning to evening.',
+          lpViews: 96, lpOrders: 7, lpEnabled: true, lpHeadlineAr: 'إطلالة مرتبة من الصباح حتى المساء', lpHeadlineEn: 'Effortlessly polished from morning to night'
+        }
+      ],
+      orders: []
+    };
+
+    let lang = 'ar';
+    let cart = loadCart();
+    let activeOrderItems = [];
+    let lastOrder = null;
+    let isSubmitting = false;
+
+    // الكتالوج ثابت في الكود — مش بيتخزن في المتصفح، فمفيش أسعار أو منتجات قديمة للزائر
+    const db = SEED_DB;
+    function saveDB() { /* الكتالوج مش بيتحفظ محلياً */ }
+
+    /* ================== التخزين المحلي (سلة + أوردرات) ================== */
+    function readJSON(key, fallback) {
+      try { const raw = localStorage.getItem(key); return raw ? JSON.parse(raw) : fallback; }
+      catch (e) { return fallback; }
+    }
+    function writeJSON(key, value) {
+      try { localStorage.setItem(key, JSON.stringify(value)); return true; }
+      catch (e) { return false; }
+    }
+    function loadCart() { const c = readJSON(CART_KEY, []); return Array.isArray(c) ? c : []; }
+    function saveCart() { writeJSON(CART_KEY, cart); }
+    function getOrders() { const o = readJSON(ORDERS_KEY, []); return Array.isArray(o) ? o : []; }
+    function saveOrders(list) { writeJSON(ORDERS_KEY, list.slice(0, 50)); }
+    function upsertOrder(order) {
+      const list = getOrders().filter(o => o.id !== order.id);
+      list.unshift(order);
+      saveOrders(list);
+    }
+    function findOrder(id) { return getOrders().find(o => o.id === id) || null; }
+    function getPending() { return readJSON(PENDING_KEY, null); }
+    function setPending(order) {
+      if (order) writeJSON(PENDING_KEY, order);
+      else { try { localStorage.removeItem(PENDING_KEY); } catch (e) {} }
+    }
+
+    /* ================== واتساب ================== */
+    function waNumber() { return String(STORE.merchantWhatsApp || '').replace(/[^0-9]/g, ''); }
+    function hasWhatsApp() { return waNumber().length >= 8; }
+    function waLink(text) { return 'https://wa.me/' + waNumber() + '?text=' + encodeURIComponent(text); }
+
+    function escapeHtml(str) {
+      return String(str ?? '').replace(/[&<>"']/g, s => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[s]));
+    }
+    function showToast(msg) {
+      const el = document.getElementById('toast');
+      el.textContent = msg;
+      el.classList.add('show');
+      setTimeout(() => el.classList.remove('show'), 2800);
+    }
+    function t(key) { return (I18N[lang] && I18N[lang][key]) || key; }
+    function toggleLang() {
+      lang = lang === 'ar' ? 'en' : 'ar';
+      document.documentElement.lang = lang;
+      document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
+      document.getElementById('langToggle').textContent = lang === 'ar' ? 'EN' : 'AR';
+      document.querySelectorAll('[data-i18n]').forEach(el => { el.textContent = t(el.dataset.i18n); });
+      router();
+    }
+
+    /* ================== السلة ================== */
+    function updateCartBadge() {
+      const count = cart.reduce((s, i) => s + i.qty, 0);
+      const el = document.getElementById('cartBtn');
+      if (el) el.textContent = (lang === 'ar' ? 'السلة' : 'Bag') + ' (' + count + ')';
+    }
+    function addToCart(pid, color, size) {
+      const p = db.products.find(x => x.id === pid);
+      if (!p || p.stock <= 0) { showToast(lang === 'ar' ? 'المنتج غير متوفر حالياً' : 'Out of stock'); return; }
+      const c = color || p.colors[0];
+      const s = size || p.sizes[0];
+      const existing = cart.find(i => i.pid === pid && i.color === c && i.size === s);
+      if (existing) existing.qty += 1;
+      else cart.push({ pid, color: c, size: s, qty: 1 });
+      saveCart();
+      updateCartBadge();
+      showToast(lang === 'ar' ? 'تمت الإضافة للسلة' : 'Added to bag');
+    }
+    function openCart() {
+      const wrap = document.getElementById('cartItems');
+      const foot = document.getElementById('cartFooter');
+      if (!cart.length) {
+        wrap.innerHTML = '<p style="color:#666;font-size:14px;">' + (lang === 'ar' ? 'السلة فارغة حالياً.' : 'Your bag is empty.') + '</p>';
+        foot.innerHTML = '';
+      } else {
+        let subtotal = 0;
+        wrap.innerHTML = cart.map((item, idx) => {
+          const p = db.products.find(x => x.id === item.pid);
+          if (!p) return '';
+          subtotal += p.price * item.qty;
+          return `<div style="border-bottom:1px solid var(--stone);padding:12px 0;font-size:13px;">
+            <div style="display:flex;justify-content:space-between;gap:10px;">
+              <strong>${escapeHtml(lang === 'ar' ? p.nameAr : p.nameEn)}</strong>
+              <span>${p.price * item.qty} ج.م</span>
+            </div>
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-top:8px;color:#666;">
+              <span>${escapeHtml(item.color)} • ${escapeHtml(item.size)}</span>
+              <span style="display:flex;align-items:center;gap:8px;">
+                <button class="icon-btn" onclick="changeQty(${idx}, -1)" aria-label="أقل">−</button>
+                <span style="min-width:18px;text-align:center;">${item.qty}</span>
+                <button class="icon-btn" onclick="changeQty(${idx}, 1)" aria-label="أكتر">+</button>
+                <button class="icon-btn" onclick="removeCartItem(${idx})" aria-label="احذف">✕</button>
+              </span>
+            </div>
+          </div>`;
+        }).join('');
+        const freeShip = subtotal >= STORE.freeShippingOver
+          ? `<div style="font-size:12px;color:var(--mocha);margin-bottom:10px;">✓ الشحن مجاني على الأوردر ده</div>`
+          : `<div style="font-size:12px;color:#8A867E;margin-bottom:10px;">ناقصك ${STORE.freeShippingOver - subtotal} ج.م وتاخد شحن مجاني</div>`;
+        foot.innerHTML = `<div style="display:flex;justify-content:space-between;font-weight:600;margin-bottom:8px;"><span>${lang === 'ar' ? 'المجموع الفرعي' : 'Subtotal'}</span><span>${subtotal} ج.م</span></div>
+          ${freeShip}
+          <button class="btn-primary" style="width:100%;" onclick="startCheckoutFromCart()">${t('btn_confirm')}</button>`;
+      }
+      document.getElementById('cartBackdrop').classList.add('open');
+    }
+    function changeQty(idx, delta) {
+      const item = cart[idx];
+      if (!item) return;
+      item.qty += delta;
+      if (item.qty < 1) cart.splice(idx, 1);
+      saveCart();
+      updateCartBadge();
+      openCart();
+    }
+    function removeCartItem(idx) { cart.splice(idx, 1); saveCart(); updateCartBadge(); openCart(); }
+    function closeModal(id) { document.getElementById(id).classList.remove('open'); }
+
+    /* ================== الأوردر ================== */
+    function openOrderModal(items, source) {
+      activeOrderItems = items.map(i => ({ ...i, source: source || 'Storefront' }));
+      const wrap = document.getElementById('orderFormWrap');
+      const done = document.getElementById('orderDone');
+      if (wrap) wrap.style.display = 'block';
+      if (done) { done.style.display = 'none'; done.innerHTML = ''; }
+      const sel = document.getElementById('ordGov');
+      sel.innerHTML = Object.keys(GOV_SHIPPING).map(g => `<option value="${escapeHtml(g)}">${escapeHtml(g)} (${GOV_SHIPPING[g]} ج.م)</option>`).join('');
+      updateOrderTotals();
+      closeModal('cartBackdrop');
+      document.getElementById('orderBackdrop').classList.add('open');
+    }
+    function startCheckoutFromCart() {
+      if (!cart.length) return;
+      openOrderModal(cart, 'Storefront Cart');
+    }
+    function updateOrderTotals() {
+      let sub = 0;
+      const lines = activeOrderItems.map(i => {
+        const p = db.products.find(x => x.id === i.pid);
+        if (!p) return '';
+        sub += p.price * i.qty;
+        return `<div>${escapeHtml(lang === 'ar' ? p.nameAr : p.nameEn)} (${escapeHtml(i.color)} / ${escapeHtml(i.size)}) × ${i.qty} — ${p.price * i.qty} ج.م</div>`;
+      }).join('');
+      const gov = document.getElementById('ordGov').value || 'القاهرة';
+      const shipping = sub >= STORE.freeShippingOver ? 0 : (GOV_SHIPPING[gov] || 60);
+      const code = (document.getElementById('ordCoupon').value || '').trim().toUpperCase();
+      const rate = db.coupons[code] || 0;
+      const discount = Math.round(sub * rate);
+      const total = Math.max(0, sub - discount + shipping);
+      document.getElementById('orderSummaryBox').innerHTML = lines;
+      document.getElementById('orderTotalBox').innerHTML =
+        `المجموع: ${sub} ج.م | الخصم: -${discount} ج.م | الشحن: ${shipping === 0 ? 'مجاني' : shipping + ' ج.م'}<br><span style="color:var(--mocha);font-size:16px;">الإجمالي النهائي: ${total} ج.م</span>`;
+    }
+    function buildOrderText(o) {
+      const lines = [];
+      lines.push('طلب جديد من ALVERO');
+      lines.push('رقم الأوردر: ' + o.id);
+      lines.push('الاسم: ' + o.name);
+      lines.push('الموبايل: ' + o.phone);
+      lines.push('المحافظة: ' + o.gov);
+      lines.push('العنوان: ' + o.address);
+      lines.push('القطع:');
+      o.items.forEach(it => {
+        lines.push('- ' + it.nameAr + ' (' + it.color + ' / ' + it.size + ') × ' + it.qty + ' = ' + (it.price * it.qty) + ' ج.م');
+      });
+      lines.push('المجموع: ' + o.subtotal + ' ج.م');
+      if (o.discount) lines.push('الخصم' + (o.coupon ? ' (' + o.coupon + ')' : '') + ': -' + o.discount + ' ج.م');
+      lines.push('الشحن: ' + (o.shipping === 0 ? 'مجاني' : o.shipping + ' ج.م'));
+      lines.push('الإجمالي: ' + o.total + ' ج.م');
+      lines.push('الدفع: عند الاستلام');
+      return lines.join('\n');
+    }
+    function postOrder(o) {
+      if (!STORE.orderEndpoint) return Promise.resolve(false);
+      return fetch(STORE.orderEndpoint, {
+        method: 'POST',
+        mode: 'no-cors',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(o)
+      }).then(() => true).catch(() => false);
+    }
+    function submitDirectOrder(e) {
+      e.preventDefault();
+      if (isSubmitting) return;
+      const name = document.getElementById('ordName').value.trim();
+      const phone = document.getElementById('ordPhone').value.trim();
+      const gov = document.getElementById('ordGov').value;
+      const address = document.getElementById('ordAddr').value.trim();
+      const coupon = (document.getElementById('ordCoupon').value || '').trim().toUpperCase();
+
+      if (name.length < 3) { showToast('اكتب الاسم بالكامل'); return; }
+      if (!/^01[0125][0-9]{8}$/.test(phone)) { showToast('رقم الموبايل مش صح — اكتبه بالشكل 01XXXXXXXXX'); return; }
+      if (address.length < 8) { showToast('اكتب العنوان بالتفصيل (الشارع والعمارة)'); return; }
+      if (!activeOrderItems.length) { showToast('السلة فاضية'); return; }
+
+      const items = [];
+      let subtotal = 0;
+      for (const i of activeOrderItems) {
+        const p = db.products.find(x => x.id === i.pid);
+        if (!p) continue;
+        items.push({ pid: p.id, slug: p.slug, nameAr: p.nameAr, nameEn: p.nameEn, color: i.color, size: i.size, qty: i.qty, price: p.price });
+        subtotal += p.price * i.qty;
+      }
+      if (!items.length) { showToast('المنتجات مش متاحة'); return; }
+
+      const shipping = subtotal >= STORE.freeShippingOver ? 0 : (GOV_SHIPPING[gov] || 60);
+      const discount = Math.round(subtotal * (db.coupons[coupon] || 0));
+      const source = (activeOrderItems[0] && activeOrderItems[0].source) || 'Storefront';
+
+      const order = {
+        id: 'ALV-' + Math.floor(100000 + Math.random() * 900000),
+        createdAt: new Date().toISOString(),
+        createdAtLabel: new Date().toLocaleString('ar-EG'),
+        name: name, phone: phone, gov: gov, address: address,
+        coupon: coupon,
+        items: items,
+        subtotal: subtotal, discount: discount, shipping: shipping,
+        total: Math.max(0, subtotal - discount + shipping),
+        source: source,
+        status: 'pending',
+        sentVia: null
+      };
+
+      isSubmitting = true;
+      const btn = document.getElementById('orderSubmitBtn');
+      if (btn) btn.disabled = true;
+
+      // ١) الأوردر بيتحفظ على جهاز العميل فوراً — حتى لو النت قطع أو الصفحة اتقفلت
+      upsertOrder(order);
+      setPending(order);
+
+      // ٢) لو فيه رابط استقبال، بيتبعت عليه
+      if (STORE.orderEndpoint) {
+        postOrder(order).then(ok => {
+          if (ok) {
+            const fresh = findOrder(order.id);
+            if (fresh) { fresh.status = 'sent'; fresh.sentVia = 'endpoint'; upsertOrder(fresh); }
+            setPending(null);
+          }
+        });
+      }
+
+      // ٣) لو رقم واتساب المتجر متظبط، بيفتح واتساب بالرسالة جاهزة
+      if (hasWhatsApp()) {
+        const win = window.open(waLink(buildOrderText(order)), '_blank');
+        if (win) {
+          order.status = 'sent';
+          order.sentVia = 'whatsapp';
+          upsertOrder(order);
+          setPending(null);
+        }
+      }
+
+      cart = [];
+      saveCart();
+      updateCartBadge();
+      document.getElementById('orderForm').reset();
+      lastOrder = order;
+      renderPendingBar();
+      showOrderDone(order);
+      isSubmitting = false;
+      if (btn) btn.disabled = false;
+    }
+    function showOrderDone(order) {
+      const wrap = document.getElementById('orderFormWrap');
+      const box = document.getElementById('orderDone');
+      if (!wrap || !box) return;
+      const sent = order.status === 'sent';
+      const text = buildOrderText(order);
+      const itemsHtml = order.items.map(i =>
+        `<div style="display:flex;justify-content:space-between;gap:8px;font-size:12.5px;padding:5px 0;"><span style="flex:1;">${escapeHtml(i.nameAr)} (${escapeHtml(i.color)} / ${escapeHtml(i.size)}) × ${i.qty}</span><span style="white-space:nowrap;">${i.price * i.qty} ج.م</span></div>`
+      ).join('');
+      box.innerHTML = `
+        <h3 style="margin-bottom:10px;">${sent ? 'طلبك اتبعت ✓' : 'طلبك محفوظ ✓'}</h3>
+        <p style="font-size:14px;margin-bottom:6px;">رقم الأوردر: <strong>${escapeHtml(order.id)}</strong></p>
+        <p style="font-size:13px;color:#6B6862;margin-bottom:14px;">${sent
+          ? 'فتحنا واتساب المتجر بالطلب كامل — دوس إرسال هناك وخلاص.'
+          : 'الطلب متسجل على الجهاز ده. دوس الزر تحت وابعته للمتجر على واتساب.'}</p>
+        <div style="background:var(--ivory);border:1px solid var(--stone);padding:12px;margin-bottom:14px;">
+          ${itemsHtml}
+          <div style="display:flex;justify-content:space-between;gap:8px;font-weight:600;font-size:13px;margin-top:10px;border-top:1px solid var(--stone);padding-top:8px;"><span>الإجمالي (دفع عند الاستلام)</span><span style="white-space:nowrap;">${order.total} ج.م</span></div>
+        </div>
+        ${hasWhatsApp() ? `<a class="btn-primary" style="display:block;text-align:center;margin-bottom:10px;" href="${waLink(text)}" target="_blank" rel="noopener" onclick="markSent('${escapeHtml(order.id)}')">${sent ? 'افتح واتساب تاني' : 'ابعت الطلب على واتساب'}</a>` : ''}
+        <button class="btn-outline" style="width:100%;margin-bottom:10px;" onclick="copyOrderText('${escapeHtml(order.id)}')">انسخ تفاصيل الطلب</button>
+        <button class="icon-btn" style="width:100%;" onclick="closeModal('orderBackdrop')">تمم</button>
+        <p style="font-size:12px;color:#8A867E;margin-top:12px;">احتفظ برقم الطلب — تتابع بيه من «تتبع الطلب».</p>`;
+      wrap.style.display = 'none';
+      box.style.display = 'block';
+    }
+    function fallbackCopy(text, done) {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); done(); }
+      catch (err) { showToast('انسخ النص يدوي'); }
+      document.body.removeChild(ta);
+    }
+    function copyOrderText(id) {
+      const order = findOrder(id) || lastOrder;
+      if (!order) return;
+      const text = buildOrderText(order);
+      const done = () => showToast('اتنسخ ✅');
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(done).catch(() => fallbackCopy(text, done));
+      } else {
+        fallbackCopy(text, done);
+      }
+    }
+    function markSent(id) {
+      const o = findOrder(id);
+      if (!o) return;
+      o.status = 'sent';
+      o.sentVia = o.sentVia || 'whatsapp';
+      upsertOrder(o);
+      const p = getPending();
+      if (p && p.id === id) setPending(null);
+      renderPendingBar();
+    }
+    function renderPendingBar() {
+      const bar = document.getElementById('pendingBar');
+      if (!bar) return;
+      const pending = getPending();
+      if (!pending) { bar.style.display = 'none'; return; }
+      const txt = document.getElementById('pendingBarText');
+      if (txt) txt.textContent = 'طلبك ' + pending.id + ' لسه ما اتبعتش للمتجر';
+      bar.style.display = 'block';
+    }
+    function resumePending() {
+      const pending = getPending();
+      if (!pending) { renderPendingBar(); return; }
+      lastOrder = pending;
+      showOrderDone(pending);
+      document.getElementById('orderBackdrop').classList.add('open');
+    }
+    function renderFloatingWa() {
+      if (!hasWhatsApp() || document.getElementById('waFloat')) return;
+      const a = document.createElement('a');
+      a.id = 'waFloat';
+      a.href = waLink('مرحبا، عندي استفسار عن منتجات ALVERO');
+      a.target = '_blank';
+      a.rel = 'noopener';
+      a.setAttribute('aria-label', 'WhatsApp');
+      a.style.cssText = 'position:fixed;bottom:92px;inset-inline-start:16px;z-index:38;background:#25D366;color:#fff;width:52px;height:52px;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 14px rgba(0,0,0,.25);font-size:24px;text-decoration:none;';
+      a.textContent = '✆';
+      document.body.appendChild(a);
+    }
+
+    /* ================== الصفحات ================== */
+    function renderHome() {
+      const cards = db.products.map(p => productCardHtml(p)).join('');
+      return `
+        <section class="hero">
+          <div class="hero-content">
+            <span class="eyebrow">${t('hero_eyebrow')}</span>
+            <h1>${t('hero_title')}</h1>
+            <p>${t('hero_desc')}</p>
+            <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:8px;">
+              <a href="#shop" class="btn-primary">${t('btn_shop')}</a>
+              <a href="#lp/${db.products[0].slug}" class="btn-outline">${t('btn_lp')}</a>
+            </div>
+          </div>
+          <div class="hero-media">
+            <img src="https://images.unsplash.com/photo-1617137968427-85924c800a22?auto=format&fit=crop&w=1200&q=85" alt="ALVERO Menswear" />
+          </div>
+        </section>
+        <section class="container">
+          <div class="section-head">
+            <h2>${lang === 'ar' ? 'أحدث الإصدارات' : 'New Arrivals'}</h2>
+            <a href="#shop" style="font-size:13px;color:var(--mocha);">${lang === 'ar' ? 'عرض الكل ←' : 'View All →'}</a>
+          </div>
+          <div class="grid">${cards}</div>
+        </section>`;
+    }
+
+    function productCardHtml(p) {
+      return `<article class="card">
+        <div class="card-img">
+          <img loading="lazy" src="${escapeHtml(p.img)}" alt="${escapeHtml(lang === 'ar' ? p.nameAr : p.nameEn)}" />
+          ${p.stock <= 0 ? '<span class="badge">نفد المخزون</span>' : (p.oldPrice ? '<span class="badge">عرض خاص</span>' : '')}
+        </div>
+        <div class="card-body">
+          <div class="card-title">${escapeHtml(lang === 'ar' ? p.nameAr : p.nameEn)}</div>
+          <div class="price-row">
+            <span>${p.price} ج.م</span>
+            ${p.oldPrice ? `<span class="price-old">${p.oldPrice} ج.م</span>` : ''}
+          </div>
+          <div class="card-actions">
+            <button class="btn-primary" onclick="addToCart('${p.id}')" ${p.stock <= 0 ? 'disabled' : ''}>${t('btn_add')}</button>
+            <a href="#lp/${escapeHtml(p.slug)}" class="btn-outline" style="text-align:center;flex:1;padding:9px 8px;font-size:12px;">${t('btn_lp')}</a>
+          </div>
+        </div>
+      </article>`;
+    }
+
+    function renderShop() {
+      return `<section class="container">
+        <div class="section-head"><h2>${t('nav_shop')}</h2></div>
+        <div class="filter-bar">
+          <input type="text" id="shopSearch" placeholder="${lang === 'ar' ? 'ابحث عن منتج...' : 'Search...'}" oninput="filterShop()" />
+          <select id="shopCat" onchange="filterShop()">
+            <option value="">${lang === 'ar' ? 'كل التصنيفات' : 'All Categories'}</option>
+            ${[...new Set(db.products.map(p => p.category))].map(c => `<option value="${escapeHtml(c)}">${escapeHtml(c)}</option>`).join('')}
+          </select>
+        </div>
+        <div class="grid" id="shopGrid">${db.products.map(productCardHtml).join('')}</div>
+      </section>`;
+    }
+    function filterShop() {
+      const q = (document.getElementById('shopSearch')?.value || '').trim().toLowerCase();
+      const cat = document.getElementById('shopCat')?.value || '';
+      const filtered = db.products.filter(p =>
+        (!cat || p.category === cat) &&
+        (p.nameAr.toLowerCase().includes(q) || p.nameEn.toLowerCase().includes(q))
+      );
+      document.getElementById('shopGrid').innerHTML = filtered.map(productCardHtml).join('') || '<p>لا توجد نتائج.</p>';
+    }
+
+    function renderLandingPage(slug) {
+      const p = db.products.find(x => x.slug === slug);
+      if (!p || !p.lpEnabled) {
+        document.title = 'الصفحة غير متاحة | ALVERO';
+        return `<section class="container"><h2>صفحة الهبوط غير متاحة</h2><a href="#home" class="btn-primary" style="display:inline-block;margin-top:12px;">العودة للرئيسية</a></section>`;
+      }
+      document.title = (lang === 'ar' ? p.nameAr : p.nameEn) + ' | ALVERO';
+      const themeClass = p.theme === 'urban' ? 'lp-theme-urban' : (p.theme === 'atelier' ? 'lp-theme-atelier' : 'lp-theme-editorial');
+      return `<div class="${themeClass}">
+        <div class="lp-wrap">
+          <div class="lp-grid">
+            <div><img src="${escapeHtml(p.img)}" alt="${escapeHtml(p.nameAr)}" style="width:100%;border:1px solid var(--stone);" /></div>
+            <div class="lp-box">
+              <span class="eyebrow">ALVERO EXCLUSIVE</span>
+              <h1 style="margin:8px 0;font-size:28px;">${escapeHtml(lang === 'ar' ? p.nameAr : p.nameEn)}</h1>
+              <p style="font-size:15px;margin-bottom:10px;opacity:0.9;">${escapeHtml(lang === 'ar' ? p.lpHeadlineAr : p.lpHeadlineEn)}</p>
+              <div class="price-row" style="font-size:22px;margin:14px 0;">
+                <span>${p.price} ج.م</span>
+                ${p.oldPrice ? `<span class="price-old">${p.oldPrice} ج.م</span>` : ''}
+              </div>
+              <p style="font-size:14px;margin-bottom:16px;">${escapeHtml(lang === 'ar' ? p.descAr : p.descEn)}</p>
+              <div style="margin-bottom:14px;">
+                <strong style="font-size:13px;">${lang === 'ar' ? 'اللون:' : 'Color:'}</strong>
+                <div class="swatches" id="lpColors">${p.colors.map((c, i) => `<button type="button" class="swatch-btn ${i === 0 ? 'active' : ''}" onclick="selectSwatch(this)">${escapeHtml(c)}</button>`).join('')}</div>
+              </div>
+              <div style="margin-bottom:16px;">
+                <div style="display:flex;justify-content:space-between;align-items:center;">
+                  <strong style="font-size:13px;">${lang === 'ar' ? 'المقاس:' : 'Size:'}</strong>
+                  <button type="button" style="background:none;border:none;color:var(--mocha);cursor:pointer;font-size:12px;text-decoration:underline;" onclick="document.getElementById('sizeBackdrop').classList.add('open')">${t('size_guide')}</button>
+                </div>
+                <div class="swatches" id="lpSizes">${p.sizes.map((s, i) => `<button type="button" class="swatch-btn ${i === 0 ? 'active' : ''}" onclick="selectSwatch(this)">${escapeHtml(s)}</button>`).join('')}</div>
+              </div>
+              <p style="font-size:12px;color:var(--mocha);margin-bottom:16px;">✓ معاينة الطلب قبل الاستلام • استبدال مجاني خلال 14 يوم • الدفع عند الاستلام</p>
+              <button class="btn-primary" style="width:100%;" onclick="buyFromLp('${p.id}')" ${p.stock <= 0 ? 'disabled' : ''}>${p.stock <= 0 ? 'نفد المخزون' : t('btn_buy')}</button>
+            </div>
+          </div>
+        </div>
+        <div class="sticky-mobile-cta">
+          <button class="btn-primary" style="width:100%;" onclick="buyFromLp('${p.id}')" ${p.stock <= 0 ? 'disabled' : ''}>${t('btn_buy')} — ${p.price} ج.م</button>
+        </div>
+      </div>`;
+    }
+    function selectSwatch(btn) {
+      btn.parentElement.querySelectorAll('.swatch-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+    }
+    function buyFromLp(pid) {
+      const p = db.products.find(x => x.id === pid);
+      if (!p) return;
+      const color = document.querySelector('#lpColors .active')?.textContent || p.colors[0];
+      const size = document.querySelector('#lpSizes .active')?.textContent || p.sizes[0];
+      openOrderModal([{ pid, color, size, qty: 1 }], 'LP:' + p.slug);
+    }
+
+    function renderTrack() {
+      return `<section class="container" style="max-width:600px;">
+        <h2 style="margin-bottom:16px;">${t('nav_track')}</h2>
+        <div style="display:flex;gap:8px;margin-bottom:20px;">
+          <input type="text" id="trackInput" placeholder="ALV-123456" style="flex:1;padding:10px;border:1px solid var(--stone);" />
+          <button class="btn-primary" onclick="doTrack()">بحث</button>
+        </div>
+        <div id="trackResult"></div>
+      </section>`;
+    }
+    function doTrack() {
+      const id = (document.getElementById('trackInput').value || '').trim().toUpperCase();
+      const box = document.getElementById('trackResult');
+      if (!id) { box.innerHTML = '<p style="color:#a33;">اكتب رقم الطلب.</p>'; return; }
+      const o = findOrder(id);
+      if (!o) {
+        box.innerHTML = `<div class="lp-box"><p style="margin-bottom:10px;">مفيش طلب بالرقم ده على الجهاز ده.</p>
+          <p style="font-size:13px;color:#6B6862;">لو طلبت من موبايل تاني، ابعت رقم الطلب للمتجر${hasWhatsApp() ? ' على واتساب' : ''} وهما يتأكدوا منه.</p>
+          ${hasWhatsApp() ? `<a class="btn-outline" style="display:inline-block;margin-top:12px;" href="${waLink('مرحبا، عايز أتابع الطلب رقم ' + id)}" target="_blank" rel="noopener">ابعت رقم الطلب على واتساب</a>` : ''}
+        </div>`;
+        return;
+      }
+      const items = o.items.map(i => `<div style="font-size:13px;padding:3px 0;">${escapeHtml(i.nameAr)} (${escapeHtml(i.color)} / ${escapeHtml(i.size)}) × ${i.qty}</div>`).join('');
+      box.innerHTML = `<div class="lp-box">
+        <strong>رقم الطلب: ${escapeHtml(o.id)}</strong><br>
+        الحالة: <span style="color:var(--mocha);">${o.status === 'sent' ? 'اتبعت للمتجر' : 'لسه ما اتبعتش للمتجر'}</span><br>
+        التاريخ: ${escapeHtml(o.createdAtLabel || '')}<br>
+        الإجمالي: ${o.total} ج.م
+        <div style="margin-top:10px;border-top:1px solid var(--stone);padding-top:10px;">${items}</div>
+        ${o.status !== 'sent' ? `<button class="btn-primary" style="width:100%;margin-top:14px;" onclick="resumePendingOrder('${escapeHtml(o.id)}')">كمّل إرسال الطلب</button>` : ''}
+      </div>`;
+    }
+    function resumePendingOrder(id) {
+      const o = findOrder(id);
+      if (!o) return;
+      lastOrder = o;
+      showOrderDone(o);
+      document.getElementById('orderBackdrop').classList.add('open');
+    }
+
+    function renderContact() {
+      const rows = [];
+      if (hasWhatsApp()) {
+        rows.push(`<p><strong>واتساب:</strong> <a href="${waLink('مرحبا، عندي استفسار عن منتجات ALVERO')}" target="_blank" rel="noopener" style="color:var(--mocha);text-decoration:underline;">اضغط للمحادثة</a></p>`);
+      }
+      if (STORE.email) {
+        rows.push(`<p style="margin-top:6px;"><strong>البريد:</strong> <a href="mailto:${escapeHtml(STORE.email)}" style="color:var(--mocha);text-decoration:underline;">${escapeHtml(STORE.email)}</a></p>`);
+      }
+      if (STORE.instagram) {
+        rows.push(`<p style="margin-top:6px;"><strong>انستجرام:</strong> <a href="https://instagram.com/${escapeHtml(STORE.instagram)}" target="_blank" rel="noopener" style="color:var(--mocha);text-decoration:underline;">@${escapeHtml(STORE.instagram)}</a></p>`);
+      }
+      rows.push(`<p style="margin-top:6px;"><strong>المكان:</strong> ${escapeHtml(lang === 'ar' ? STORE.cityAr : STORE.cityEn)}</p>`);
+      return `<section class="container" style="max-width:640px;">
+        <h2 style="margin-bottom:16px;">${t('nav_contact')}</h2>
+        <div class="lp-box">
+          <p style="margin-bottom:12px;">فريق ALVERO متاح للرد على استفساراتكم بخصوص المقاسات والطلبات والشحن يومياً.</p>
+          ${rows.join('')}
+          <p style="margin-top:14px;font-size:13px;color:#6B6862;">توصيل لكل محافظات مصر • الدفع عند الاستلام مع معاينة الطلب • استبدال خلال 14 يوم</p>
+        </div>
+      </section>`;
+    }
+
+    function renderAdmin() {
+      if (sessionStorage.getItem('alvero_admin_ok') !== '1') {
+        return `<section class="container" style="max-width:440px;">
+          <div class="lp-box">
+            <h2 style="margin-bottom:12px;">دخول لوحة المتجر</h2>
+            <form onsubmit="event.preventDefault();loginAdmin();">
+              <div class="form-group">
+                <label>كلمة المرور</label>
+                <input type="password" id="adminPinInput" autocomplete="current-password" />
+              </div>
+              <button type="submit" class="btn-primary" style="width:100%;">دخول</button>
+            </form>
+          </div>
+        </section>`;
+      }
+      const orders = getOrders();
+      const rows = db.products.map(p => {
+        const conv = p.lpViews ? (((p.lpOrders || 0) / p.lpViews) * 100).toFixed(1) : '0.0';
+        return `<tr>
+          <td>${escapeHtml(p.nameAr)}</td>
+          <td>${p.price} ج.م</td>
+          <td>${p.stock}</td>
+          <td>${escapeHtml(p.theme)}</td>
+          <td>${p.lpViews || 0} / ${p.lpOrders || 0} (${conv}%)</td>
+          <td><a href="#lp/${escapeHtml(p.slug)}" style="color:var(--mocha);text-decoration:underline;">فتح LP</a></td>
+        </tr>`;
+      }).join('');
+      const orderRows = orders.map(o => `<tr>
+        <td>${escapeHtml(o.id)}</td><td>${escapeHtml(o.name)}</td><td>${escapeHtml(o.phone)}</td>
+        <td>${escapeHtml(o.gov)}</td><td>${o.total} ج.م</td><td>${o.status === 'sent' ? 'اتبعت' : 'لسه ما اتبعتش'}</td>
+      </tr>`).join('') || '<tr><td colspan="6">مفيش طلبات على المتصفح ده.</td></tr>';
+      return `<section class="container">
+        <div class="section-head">
+          <h2>لوحة المتجر (معاينة)</h2>
+          <div style="display:flex;gap:8px;">
+            <button class="icon-btn" onclick="downloadText('sitemap.xml', generateSitemap())">تحميل sitemap.xml</button>
+            <button class="icon-btn" onclick="downloadText('robots.txt', 'User-agent: *\nAllow: /\n')">تحميل robots.txt</button>
+          </div>
+        </div>
+        <p style="font-size:13px;color:#6B6862;margin-bottom:20px;">الطلبات اللي تحت دي اللي اتعملت من المتصفح ده بس (معاينة). الطلبات الحقيقية بتوصل على واتساب المتجر.</p>
+        <h3 style="margin-bottom:10px;">المنتجات وصفحات الهبوط</h3>
+        <div style="overflow-x:auto;margin-bottom:28px;">
+          <table><thead><tr><th>المنتج</th><th>السعر</th><th>المخزون</th><th>الثيم</th><th>زيارات / طلبات (تحويل)</th><th>الرابط</th></tr></thead><tbody>${rows}</tbody></table>
+        </div>
+        <h3 style="margin-bottom:10px;">الطلبات (${orders.length})</h3>
+        <div style="overflow-x:auto;">
+          <table><thead><tr><th>رقم الطلب</th><th>العميل</th><th>الهاتف</th><th>المحافظة</th><th>الإجمالي</th><th>الحالة</th></tr></thead><tbody>${orderRows}</tbody></table>
+        </div>
+      </section>`;
+    }
+    function loginAdmin() {
+      const val = document.getElementById('adminPinInput').value;
+      if (val === ADMIN_PIN) {
+        sessionStorage.setItem('alvero_admin_ok', '1');
+        router();
+      } else {
+        showToast('كلمة المرور غير صحيحة');
+      }
+    }
+    function generateSitemap() {
+      const base = location.origin + location.pathname;
+      const urls = db.products.map(p => `  <url><loc>${base}#lp/${p.slug}</loc></url>`).join('\n');
+      return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n  <url><loc>${base}#home</loc></url>\n${urls}\n</urlset>`;
+    }
+    function downloadText(name, content) {
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(new Blob([content], { type: 'text/plain' }));
+      a.download = name;
+      a.click();
+    }
+
+
+    function renderFooterContact() {
+      const el = document.getElementById('footerWa');
+      if (!el) return;
+      el.innerHTML = hasWhatsApp()
+        ? 'واتساب: <a href="' + waLink('مرحبا، عندي استفسار عن منتجات ALVERO') + '" target="_blank" rel="noopener" style="color:var(--ivory);text-decoration:underline;">كلمنا على واتساب</a>'
+        : 'توصيل لكل محافظات مصر • الدفع عند الاستلام';
+    }
+
+    function router() {
+      const hash = location.hash || '#home';
+      const app = document.getElementById('app');
+      if (hash.startsWith('#lp/')) {
+        app.innerHTML = renderLandingPage(hash.slice(4));
+      } else if (hash === '#shop') {
+        app.innerHTML = renderShop();
+        document.title = (lang === 'ar' ? 'جميع المنتجات' : 'Shop All') + ' | ALVERO';
+      } else if (hash === '#track') {
+        app.innerHTML = renderTrack();
+        document.title = (lang === 'ar' ? 'تتبع الطلب' : 'Track Order') + ' | ALVERO';
+      } else if (hash === '#contact') {
+        app.innerHTML = renderContact();
+        document.title = (lang === 'ar' ? 'تواصل معنا' : 'Contact') + ' | ALVERO';
+      } else if (hash === '#admin') {
+        app.innerHTML = renderAdmin();
+        document.title = 'لوحة المتجر | ALVERO';
+      } else {
+        app.innerHTML = renderHome();
+        document.title = 'ALVERO — أزياء رجالية أوروبية عصرية';
+      }
+      window.scrollTo(0, 0);
+    }
+
+    window.addEventListener('hashchange', router);
+    updateCartBadge();
+    router();
+    renderPendingBar();
+    renderFloatingWa();
+    renderFooterContact();
+  </script>
+</body>
+</html>
