@@ -183,11 +183,13 @@ ul{list-style:none}
 .num span{font-size:12px;text-align:end;line-height:1.6}
 
 /* ---------- شريط الشراء الثابت ---------- */
-.sticky{position:fixed;bottom:0;left:0;right:0;background:#fff;border-top:1px solid var(--line);padding:9px 14px;display:flex;align-items:center;gap:12px;z-index:45}
+.sticky{position:fixed;bottom:0;left:0;right:0;background:#fff;border-top:1px solid var(--line);padding:9px 14px;display:flex;align-items:center;gap:12px;z-index:45;transition:transform .22s ease,opacity .22s ease}
+.sticky.is-hidden{transform:translateY(115%);opacity:0;pointer-events:none}
 .sticky .sp{font-size:9.5px;color:var(--muted);line-height:1.3}
 .sticky .sprice{font-size:15px;font-weight:700;line-height:1.3}
 .sticky .btn-dark{flex:1;padding:13px;font-size:13px;text-align:center}
 body.has-sticky{padding-bottom:78px}
+body.has-sticky.no-sticky{padding-bottom:0}
 
 /* ---------- الطبقات (سلة / بحث / قائمة / مفضلة) ---------- */
 .ov{position:fixed;inset:0;z-index:60;display:none}
@@ -1370,6 +1372,7 @@ footer p,footer a{font-size:11.5px;color:#CFCBC2;line-height:1.9}
       renderPendingBar();
       if (hash.startsWith('#lp/')) {
         app.innerHTML = renderLp(hash.slice(4));
+        watchFooterBar();
         window.scrollTo(0, 0);
         return;
       }
@@ -1379,6 +1382,7 @@ footer p,footer a{font-size:11.5px;color:#CFCBC2;line-height:1.9}
       else if (hash === '#contact') { app.innerHTML = renderContact(); document.title = t('contact_title') + ' | ALVERO'; }
       else if (hash === '#admin') { app.innerHTML = renderAdmin(); document.title = t('admin_title') + ' | ALVERO'; }
       else { app.innerHTML = renderHome(); document.title = 'ALVERO — ' + (lang === 'ar' ? 'أزياء رجالية أوروبية عصرية' : 'Modern European Menswear'); }
+      watchFooterBar();
       if (hash.startsWith('#home-')) {
         const id = hash.slice(1);
         const el = document.getElementById(id);
@@ -1386,6 +1390,23 @@ footer p,footer a{font-size:11.5px;color:#CFCBC2;line-height:1.9}
       }
       window.scrollTo(0, 0);
     }
+
+    /* شريط الشراء السفلي يختفي لما الفوتر يبان، عشان ما يغطيش أي نص */
+    let footerObs = null;
+    function watchFooterBar() {
+      const bar = document.querySelector('.sticky');
+      const foot = document.querySelector('footer');
+      if (footerObs) { footerObs.disconnect(); footerObs = null; }
+      if (!bar || !foot) return;
+      if (!('IntersectionObserver' in window)) return;
+      footerObs = new IntersectionObserver(entries => {
+        const shown = entries[0].isIntersecting;
+        bar.classList.toggle('is-hidden', shown);
+        document.body.classList.toggle('no-sticky', shown);
+      }, { threshold: 0 });
+      footerObs.observe(foot);
+    }
+    window.addEventListener('resize', () => { const b = document.querySelector('.sticky'); if (b) watchFooterBar(); });
 
     window.addEventListener('hashchange', router);
     renderStaticTexts();
