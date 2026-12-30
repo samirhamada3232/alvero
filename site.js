@@ -1,7 +1,7 @@
 /* ============================================================
    رقم واتساب الطلبات — غيّره من هنا فقط (دولي: بدون + وبدون مسافات)
    ============================================================ */
-const WHATSAPP_NUMBER = '201279459226';
+const WHATSAPP_NUMBER = '201501089151';
 
 /* ============================================================
    باقي إعدادات المتجر
@@ -239,6 +239,65 @@ function initProduct() {
   calc();
 }
 
+
+
+/* ============================================================
+   الرئيسية — فلترة الأقسام والبحث
+   ============================================================ */
+function initHome() {
+  var grid = $('#grid'); if (!grid) return;
+  var cards = $$('.pcard', grid);
+  var empty = $('#empty');
+  var chips = $$('#chips .chip');
+  var state = { cat: 'all', q: '' };
+
+  function render() {
+    var shown = 0;
+    cards.forEach(function (c) {
+      var okCat = state.cat === 'all' || c.getAttribute('data-cat') === state.cat;
+      var hay = (c.getAttribute('data-search') || '').toLowerCase();
+      var okQ = !state.q || hay.indexOf(state.q) > -1;
+      var show = okCat && okQ;
+      c.style.display = show ? '' : 'none';
+      if (show) shown++;
+    });
+    if (empty) empty.hidden = shown > 0;
+    chips.forEach(function (b) { b.classList.toggle('on', b.getAttribute('data-chip') === state.cat); });
+  }
+
+  chips.forEach(function (b) {
+    b.addEventListener('click', function () { state.cat = b.getAttribute('data-chip'); render(); });
+  });
+  $$('[data-filter]').forEach(function (a) {
+    a.addEventListener('click', function () { state.cat = a.getAttribute('data-filter'); render(); });
+  });
+
+  window.__setSearch = function (v) { state.q = (v || '').trim().toLowerCase(); render(); };
+
+  var m = /[?&]q=([^&]*)/.exec(location.search);
+  if (m) {
+    var v = decodeURIComponent(m[1].replace(/\+/g, ' '));
+    var qi = $('#q'); if (qi) qi.value = v;
+    window.__setSearch(v);
+  }
+  render();
+}
+
+function initSearch() {
+  var f = $('#searchForm'); if (!f) return;
+  f.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var v = ($('#q').value || '').trim();
+    if (typeof window.__setSearch === 'function') {
+      window.__setSearch(v);
+      var sec = $('#products');
+      if (sec) sec.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    } else {
+      location.href = 'index.html' + (v ? '?q=' + encodeURIComponent(v) : '') + '#products';
+    }
+  });
+}
+
 /* ============================================================
    التشغيل
    ============================================================ */
@@ -246,5 +305,7 @@ document.addEventListener('DOMContentLoaded', function () {
   initDrawer();
   initToTop();
   initYear();
+  initSearch();
+  initHome();
   if (document.body.getAttribute('data-product')) initProduct();
 });
