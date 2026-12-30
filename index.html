@@ -1,1418 +1,286 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>ALVERO — أزياء رجالية أوروبية عصرية</title>
-  <meta name="description" content="ALVERO — أناقة لا تتبع الموضة… بل تصنعها. قصّات أوروبية دقيقة وخامات طبيعية مختارة." />
-  <meta property="og:title" content="ALVERO — Premium Menswear" />
-  <meta property="og:description" content="قصّات أوروبية دقيقة، خامات طبيعية مختارة، وتفاصيل صُممت لتدوم." />
-  <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://samirhamada3232.github.io/alvero/" />
-  <meta property="og:image" content="https://images.unsplash.com/photo-1617137968427-85924c800a22?auto=format&fit=crop&w=1200&q=85" />
-  <meta property="og:locale" content="ar_EG" />
-  <meta name="theme-color" content="#1C1C1A" />
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%231C1C1A'/%3E%3Ctext x='50' y='72' font-size='64' font-family='Georgia,serif' fill='%23F7F4EF' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@300;400;500;600;700&family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
-  <style>
-/* ============================================================
-   ALVERO — ستايل المتجر (موبايل أولاً)
-   أي تعديل في الألوان أو المسافات من هنا
-   ============================================================ */
-:root{
-  --cream:#F7F4EF;      /* خلفية الصفحة */
-  --soft:#F1ECE3;       /* خلفية البطاقات الرمادية */
-  --card:#FFFFFF;
-  --ink:#1C1C1A;        /* الأسود */
-  --muted:#6F6B63;      /* رمادي النص */
-  --mocha:#A2845E;      /* الموكا */
-  --line:#E6E0D5;       /* لون الحدود */
-  --media:#EDE8DF;      /* خلفية الصور */
-}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{font-family:'Alexandria','Inter',sans-serif;background:var(--cream);color:var(--ink);font-size:14px;line-height:1.6}
-[dir=ltr] body{font-family:'Inter','Alexandria',sans-serif}
-img{display:block;max-width:100%}
-a{color:inherit;text-decoration:none}
-button{font:inherit;color:inherit;background:none;border:none;cursor:pointer}
-ul{list-style:none}
-.wrap{max-width:1240px;margin:0 auto;padding:0 16px}
-.serif{font-family:'Cormorant Garamond',serif}
-
-/* ---------- الشريط العلوي ---------- */
-.ann{background:var(--ink);color:#F3EEE4;text-align:center;font-size:11px;line-height:1.55;padding:7px 16px}
-.ann b{color:#C9A87C;font-weight:500}
-
-/* ---------- الهيدر ---------- */
-.hdr{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.97);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-.hdr-in{position:relative;display:flex;align-items:center;justify-content:space-between;height:56px;padding:0 14px}
-.brand{position:absolute;left:50%;transform:translateX(-50%);font-family:'Cormorant Garamond',serif;font-size:22px;letter-spacing:.2em;font-weight:700;padding-inline-start:.2em;line-height:1;white-space:nowrap}
-.hdr-side{display:flex;align-items:center;gap:11px}
-.icon-btn{width:26px;height:26px;display:grid;place-items:center;position:relative}
-.icon-btn svg{width:20px;height:20px;stroke:var(--ink);fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
-.badge{position:absolute;top:-5px;inset-inline-start:-7px;background:var(--ink);color:#fff;font-size:9px;min-width:15px;height:15px;border-radius:8px;display:grid;place-items:center;padding:0 3px}
-.lang-btn{border:1px solid var(--ink);font-size:10.5px;padding:3px 7px;letter-spacing:.08em;line-height:1.2}
-/* هيدر صفحة المنتج */
-.hdr.lp .hdr-home-only,.hdr.lp .hdr-lp-hide{display:none}
-.hdr.lp .brand{position:static;left:auto;transform:none;font-size:20px;letter-spacing:.16em;padding-inline-start:.16em}
-.hdr .hdr-lp-only{display:none}
-.hdr.lp .hdr-lp-only{display:flex}
-.hdr-buy{background:var(--ink);color:#fff;font-size:11.5px;padding:8px 14px}
-
-/* ---------- الهيرو ---------- */
-.hero{position:relative;height:70vh;min-height:430px;max-height:600px;overflow:hidden;background:#8B8579}
-.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 22%}
-.hero::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(22,20,17,.18) 0%,rgba(22,20,17,.30) 45%,rgba(22,20,17,.66) 100%)}
-.hero-in{position:absolute;inset:0;z-index:2;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;text-align:center;padding:0 22px 34px;color:#fff}
-.hero h1{font-size:29px;line-height:1.4;font-weight:700;letter-spacing:-.3px;margin-bottom:10px;text-shadow:0 1px 12px rgba(0,0,0,.25)}
-.hero-actions{display:flex;gap:10px;margin-top:4px}
-.hero-sub{font-size:13px;line-height:1.75;max-width:330px;opacity:.92;margin-bottom:18px}
-.hero-chip{align-self:flex-start;margin-bottom:12px;font-size:10.5px;letter-spacing:.06em;padding:6px 11px;border:1px solid rgba(255,255,255,.6);background:rgba(20,18,15,.28);backdrop-filter:blur(4px);color:#fff}
-.btn-white{background:#fff;color:var(--ink);padding:12px 24px;font-size:12.5px;font-weight:600}
-.btn-line-white{border:1px solid rgba(255,255,255,.85);color:#fff;padding:12px 24px;font-size:12.5px}
-
-/* ---------- شريط المميزات ---------- */
-.features{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:14px 16px 0}
-.feature{background:var(--soft);padding:15px 10px;text-align:center}
-.feature h3{font-size:12.5px;font-weight:600;margin-bottom:4px}
-.feature p{font-size:10.5px;color:var(--muted);line-height:1.55}
-
-/* ---------- عناوين الأقسام ---------- */
-.sec{padding:34px 16px 0}
-.sec-head{display:flex;align-items:flex-end;justify-content:space-between;margin-bottom:16px;gap:12px}
-.sec-eyebrow{font-size:11px;color:var(--mocha);margin-bottom:3px}
-.sec-title{font-size:25px;font-weight:700;line-height:1.3}
-.sec-link{font-size:11.5px;border-bottom:1px solid var(--ink);padding-bottom:2px;white-space:nowrap;margin-bottom:4px}
-
-/* ---------- كروت المنتجات ---------- */
-.grid2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.pcard{background:var(--card);border:1px solid var(--line);display:flex;flex-direction:column}
-.pcard-media{position:relative;flex:0 0 auto;aspect-ratio:4/5;overflow:hidden;background:var(--media);display:block}
-.pcard-media img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
-.pcard-media:active img{transform:scale(1.02)}
-.wish-btn{position:absolute;top:8px;inset-inline-end:8px;width:28px;height:28px;background:rgba(255,255,255,.94);display:grid;place-items:center;border-radius:50%}
-.wish-btn svg{width:15px;height:15px;stroke:var(--ink);fill:none;stroke-width:1.7}
-.wish-btn.on svg{fill:#B4483C;stroke:#B4483C}
-.disc{position:absolute;top:8px;inset-inline-start:8px;background:var(--ink);color:#fff;font-size:10px;padding:2px 6px;letter-spacing:.02em}
-.pcard-body{padding:10px 9px 12px;display:flex;flex-direction:column;gap:5px;flex:1}
-.pcat{font-size:10px;color:var(--mocha);text-align:center}
-.pname{font-size:12px;font-weight:600;text-align:center;line-height:1.5;min-height:36px}
-.swatches{display:flex;gap:5px;justify-content:center;margin-bottom:2px}
-.sw{width:11px;height:11px;border:1px solid rgba(0,0,0,.14);display:block}
-.price{display:flex;align-items:center;justify-content:center;gap:6px;font-size:13px;font-weight:700}
-.price s{font-size:10.5px;color:var(--muted);font-weight:400}
-.pcard-actions{display:flex;gap:6px;margin-top:8px}
-.pcard-actions>*{flex:1;text-align:center;padding:8px 4px;font-size:11px}
-.btn-dark{background:var(--ink);color:#fff;font-weight:500;display:block}
-.btn-dark:active{opacity:.85}
-.btn-ghost{background:#fff;border:1px solid var(--line);display:block}
-
-/* ---------- سكرول أفقي (الأكثر مبيعاً) ---------- */
-.scroller{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:4px;-webkit-overflow-scrolling:touch}
-.scroller::-webkit-scrollbar{display:none}
-.scroller .pcard{flex:0 0 47.5%;width:47.5%;min-width:0;scroll-snap-align:start}
-
-/* ---------- الأسئلة الشائعة ---------- */
-.faq{padding:36px 16px 0}
-.faq-title{text-align:center;font-size:22px;font-weight:700;margin-bottom:18px}
-.faq-item{background:#fff;border:1px solid var(--line);margin-bottom:8px}
-.faq-q{width:100%;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px;font-size:12.5px;font-weight:600;text-align:start}
-.faq-sign{font-size:15px;font-weight:400;color:var(--muted);line-height:1}
-.faq-a{display:none;padding:0 14px 14px;font-size:11.5px;color:var(--muted);line-height:1.8}
-.faq-item.open .faq-a{display:block}
-
-/* ---------- موديلات أخرى ---------- */
-.stack{display:grid;gap:12px}
-.scard{background:#fff;border:1px solid var(--line)}
-.scard-media{position:relative;aspect-ratio:4/5;background:var(--media);overflow:hidden}
-.scard-media img{width:100%;height:100%;object-fit:cover}
-.scard-body{padding:10px 12px 12px;text-align:center}
-.scard h3{font-size:12.5px;font-weight:600}
-.scard .price{margin-top:4px}
-
-/* ---------- صفحة المنتج ---------- */
-.lp-hero{position:relative;height:490px;overflow:hidden;background:#6E6A62}
-.lp-hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 30%}
-.lp-hero::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,18,15,.22) 0%,rgba(20,18,15,.42) 40%,rgba(20,18,15,.72) 100%)}
-.lp-hero-in{position:absolute;inset:0;z-index:2;display:flex;flex-direction:column;justify-content:space-between;padding:42px 18px 18px;color:#fff}
-.chips{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
-.chip{font-size:10px;padding:5px 9px;border:1px solid rgba(255,255,255,.6);color:#fff}
-.chip.solid{background:#fff;color:var(--ink);border-color:#fff}
-.lp-hero-mid{text-align:center}
-.lp-hero-mid h1{font-size:26px;padding:0 4px;font-weight:700;line-height:1.45;margin-bottom:10px;text-shadow:0 1px 14px rgba(0,0,0,.3)}
-.lp-hero-mid p{font-size:12px;line-height:1.7;opacity:.94;margin-bottom:16px}
-.btn-white-lg{background:#fff;color:var(--ink);padding:13px 16px;font-size:12px;font-weight:600;width:100%;max-width:320px;margin:0 auto;display:block}
-.lp-hero-price{font-size:20px;font-weight:700}
-
-.gal{padding:14px 16px 0}
-.gal-main{aspect-ratio:4/5;background:var(--media);overflow:hidden}
-.gal-main img{width:100%;height:100%;object-fit:cover}
-.gal-thumbs{display:flex;gap:8px;margin-top:8px;justify-content:flex-start}
-.gal-thumb{width:70px;height:86px;background:var(--media);overflow:hidden;border:1px solid transparent}
-.gal-thumb.on{border-color:var(--ink)}
-.gal-thumb img{width:100%;height:100%;object-fit:cover}
-
-.lp-info{padding:22px 16px 0}
-.lp-cat{font-size:11px;color:var(--mocha)}
-.lp-title{font-size:23px;font-weight:700;line-height:1.4;margin:4px 0 10px}
-.lp-desc{font-size:12px;color:var(--muted);line-height:1.85}
-.lp-price{display:flex;align-items:center;gap:10px;margin:14px 0 6px;flex-wrap:wrap;row-gap:6px}
-.lp-price b{font-size:23px;font-weight:700}
-.lp-price s{font-size:12.5px;color:var(--muted)}
-.save{background:var(--mocha);color:#fff;font-size:10px;padding:3px 7px}
-.stock{font-size:11px;color:var(--mocha)}
-.opt-label{font-size:12px;font-weight:600;margin:18px 0 8px;display:flex;justify-content:space-between;align-items:center;gap:10px}
-.opt-label a,.opt-label button{font-size:10.5px;color:var(--mocha);border-bottom:1px solid var(--mocha);padding:0;font-weight:400}
-.color-opts{display:flex;gap:8px;flex-wrap:wrap}
-.color-opt{border:1px solid var(--line);background:#fff;padding:8px 10px;font-size:11px;display:flex;align-items:center;gap:7px}
-.color-opt.on{border-color:var(--ink)}
-.color-opt i{width:13px;height:13px;display:block;border:1px solid rgba(0,0,0,.14)}
-.size-opts{display:flex;gap:8px;flex-wrap:wrap}
-.size-opt{border:1px solid var(--line);background:#fff;min-width:46px;padding:9px 0;text-align:center;font-size:11.5px}
-.size-opt.on{background:var(--mocha);border-color:var(--mocha);color:#fff}
-.buy-lg{width:100%;background:var(--ink);color:#fff;padding:15px;font-size:13.5px;font-weight:600;margin-top:18px}
-.buy-lg[disabled]{background:#B8B3AA}
-.note-box{background:var(--soft);border:1px solid var(--line);padding:12px;font-size:11px;color:var(--muted);margin-top:12px;text-align:center;line-height:1.8}
-
-.nums{padding:28px 16px 0;display:grid;gap:8px}
-.num{background:#fff;border:1px solid var(--line);padding:15px 14px;display:flex;justify-content:space-between;gap:12px;align-items:center}
-.num b{font-size:11px;color:var(--mocha);font-weight:500}
-.num span{font-size:12px;text-align:end;line-height:1.6}
-
-/* ---------- شريط الشراء الثابت ---------- */
-.sticky{position:fixed;bottom:0;left:0;right:0;background:#fff;border-top:1px solid var(--line);padding:9px 14px;display:flex;align-items:center;gap:12px;z-index:45;transition:transform .22s ease,opacity .22s ease}
-.sticky.is-hidden{transform:translateY(115%);opacity:0;pointer-events:none}
-.sticky .sp{font-size:9.5px;color:var(--muted);line-height:1.3}
-.sticky .sprice{font-size:15px;font-weight:700;line-height:1.3}
-.sticky .btn-dark{flex:1;padding:13px;font-size:13px;text-align:center}
-body.has-sticky{padding-bottom:78px}
-body.has-sticky.no-sticky{padding-bottom:0}
-
-/* ---------- الطبقات (سلة / بحث / قائمة / مفضلة) ---------- */
-.ov{position:fixed;inset:0;z-index:60;display:none}
-.ov.open{display:block}
-.ov-bg{position:absolute;inset:0;background:rgba(28,28,26,.5)}
-.sheet{position:absolute;inset-inline:0;bottom:0;max-height:93vh;background:#fff;display:flex;flex-direction:column;overflow:hidden;animation:up .22s ease}
-@keyframes up{from{transform:translateY(14px);opacity:.6}to{transform:none;opacity:1}}
-.sheet-head{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:13px 16px;border-bottom:1px solid var(--line)}
-.sheet-head h3{font-size:13.5px;font-weight:600}
-.sheet-body{overflow-y:auto;padding:16px;-webkit-overflow-scrolling:touch}
-.x-btn{width:30px;height:30px;display:grid;place-items:center;border:1px solid var(--line);font-size:13px;flex:0 0 auto}
-.side{position:absolute;top:0;bottom:0;inset-inline-end:0;width:84%;max-width:340px;background:#fff;display:flex;flex-direction:column;overflow:hidden;animation:slide .22s ease}
-@keyframes slide{from{transform:translateX(20px);opacity:.6}to{transform:none;opacity:1}}
-.side a,.side button.nav-item{display:block;width:100%;text-align:start;padding:14px 18px;border-bottom:1px solid var(--line);font-size:13px}
-.side .nav-head{padding:16px 18px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center}
-
-/* ---------- فورم الطلب ---------- */
-.field{margin-bottom:9px}
-.field input,.field select,.field textarea{width:100%;padding:12px;border:1px solid var(--line);background:#fff;font:inherit;font-size:12.5px;color:var(--ink)}
-.field input::placeholder,.field textarea::placeholder{color:#A9A49B}
-.field textarea{resize:vertical}
-.coupon-row{display:flex;gap:8px}
-.coupon-row input{flex:1;padding:12px;border:1px solid var(--line);font:inherit;font-size:12px}
-.coupon-row button{border:1px solid var(--ink);padding:0 16px;font-size:12px}
-.sum{background:var(--soft);border:1px solid var(--line);padding:12px;font-size:12px;margin:12px 0}
-.sum div{display:flex;justify-content:space-between;padding:3px 0}
-.sum .tot{font-weight:700;border-top:1px solid var(--line);margin-top:6px;padding-top:8px;font-size:13px}
-.confirm-btn{width:100%;background:var(--ink);color:#fff;padding:15px;font-size:13.5px;font-weight:600}
-.confirm-btn[disabled]{background:#B8B3AA}
-
-/* ---------- سطر القطعة في السلة/الطلب ---------- */
-.line{display:flex;gap:10px;padding:10px 0;border-bottom:1px solid var(--line);align-items:center}
-.line img{width:56px;height:70px;object-fit:cover;background:var(--media);flex:0 0 auto}
-.line .li{flex:1;min-width:0}
-.line .li b{display:block;font-size:11.5px;font-weight:600;line-height:1.5}
-.line .li span{font-size:10.5px;color:var(--muted)}
-.line .li .lp{font-size:11.5px;font-weight:600;margin-top:2px}
-.qty{display:flex;align-items:center;border:1px solid var(--line)}
-.qty button{width:26px;height:26px;font-size:13px;line-height:1}
-.qty span{min-width:22px;text-align:center;font-size:11.5px}
-.rm{font-size:15px;color:var(--muted);padding:0 4px}
-
-/* ---------- بحث ---------- */
-.search-panel{position:absolute;inset-inline:0;top:0;background:#fff;padding:14px 16px 20px;max-height:100%;overflow-y:auto}
-.search-input{width:100%;border:1px solid var(--line);padding:12px;font:inherit;font-size:13px}
-.search-row{display:flex;gap:10px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line);width:100%;text-align:start}
-.search-row img{width:46px;height:58px;object-fit:cover;background:var(--media);flex:0 0 auto}
-.search-row b{display:block;font-size:12px;font-weight:600}
-.search-row span{font-size:10.5px;color:var(--muted)}
-
-/* ---------- عام ---------- */
-.toast{position:fixed;bottom:86px;left:50%;transform:translateX(-50%);background:var(--ink);color:#fff;padding:10px 18px;font-size:11.5px;z-index:90;display:none;max-width:88vw;text-align:center}
-.toast.show{display:block}
-#pendingBar{display:none;background:var(--mocha);color:#fff;text-align:center;font-size:11.5px;padding:9px 14px}
-#pendingBar button{background:#fff;color:var(--ink);padding:5px 12px;margin-inline-start:8px;font-size:11px}
-.empty{font-size:12px;color:var(--muted);text-align:center;padding:26px 0}
-.page{padding:26px 16px 0;max-width:640px;margin:0 auto}
-.page h2{font-size:20px;font-weight:700;margin-bottom:14px}
-.box{background:#fff;border:1px solid var(--line);padding:16px;font-size:12.5px;line-height:1.9}
-table{width:100%;border-collapse:collapse;background:#fff;font-size:11.5px}
-th,td{border:1px solid var(--line);padding:8px;text-align:start}
-th{background:var(--ink);color:#fff;font-weight:500}
-
-footer{background:var(--ink);color:#EFEAE0;padding:40px 16px 26px;margin-top:44px}
-.foot-grid{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:1fr;gap:24px;padding-bottom:22px;border-bottom:1px solid #3A3A36}
-.foot-brand{font-family:'Cormorant Garamond',serif;font-size:26px;letter-spacing:.28em;margin-bottom:8px}
-footer h4{font-size:12px;margin-bottom:8px;font-weight:600}
-footer p,footer a{font-size:11.5px;color:#CFCBC2;line-height:1.9}
-.foot-links{display:flex;flex-direction:column;gap:4px}
-.copy{text-align:center;font-size:10.5px;color:#9A968E;margin-top:18px}
-
-/* ---------- الشاشات الكبيرة ---------- */
-@media (min-width:900px){
-  body{font-size:15px}
-  .hdr-in{height:68px;padding:0 28px}
-  .brand{font-size:27px}
-  .hero{height:620px;max-height:640px}
-  .hero h1{font-size:44px;max-width:760px}
-  .features{grid-template-columns:repeat(4,1fr);padding:18px 28px 0;gap:12px}
-  .sec{padding:52px 28px 0}
-  .sec-title{font-size:34px}
-  .grid2{grid-template-columns:repeat(4,1fr);gap:16px}
-  .scroller .pcard{flex:0 0 23.5%;width:23.5%}
-  .stack{grid-template-columns:repeat(3,1fr)}
-  .lp-hero{height:640px}
-  .lp-hero-mid h1{font-size:38px}
-  .gal,.lp-info,.nums,.faq{padding-inline:28px;max-width:1240px;margin:0 auto}
-  .gal-main{max-width:720px;margin:0 auto}
-  .gal-thumbs{max-width:720px;margin:8px auto 0}
-  .lp-title{font-size:30px}
-  .foot-grid{grid-template-columns:2fr 1fr 1fr}
-  .sheet{inset-inline:auto;inset-inline-end:50%;transform:translateX(50%);width:560px;border:1px solid var(--line)}
-}
-  </style>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>ALVERO — هوديز ميلتون قطن | دفع عند الاستلام</title>
+<meta name="description" content="هوديز ALVERO ميلتون قطن تقيل بقصّات عصرية — 8 موديلات، مقاسات M حتى XXL، دفع عند الاستلام ومعاينة قبل الدفع وشحن لكل محافظات مصر." />
+<meta name="theme-color" content="#1C1C1A" />
+<link rel="canonical" href="https://samirhamada3232.github.io/alvero/" />
+<meta property="og:type" content="website" />
+<meta property="og:locale" content="ar_EG" />
+<meta property="og:site_name" content="ALVERO" />
+<meta property="og:title" content="ALVERO — هوديز ميلتون قطن" />
+<meta property="og:description" content="هوديز ALVERO ميلتون قطن تقيل بقصّات عصرية — 8 موديلات، مقاسات M حتى XXL، دفع عند الاستلام ومعاينة قبل الدفع وشحن لكل محافظات مصر." />
+<meta property="og:url" content="https://samirhamada3232.github.io/alvero/" />
+<meta property="og:image" content="https://samirhamada3232.github.io/alvero/ck-black.jpg" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%231C1C1A'/%3E%3Ctext x='50' y='72' font-size='64' font-family='Georgia,serif' fill='%23F7F4EF' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@300;400;500;600;700&family=Cormorant+Garamond:wght@600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="style.css" />
 </head>
-<body>
-  <div id="pendingBar"><span id="pendingBarText"></span><button onclick="resumePending()">كمّل الطلب</button></div>
-
-  <div class="ann" id="annBar"></div>
-
-  <header class="hdr" id="hdr">
-    <div class="hdr-in">
-      <div class="hdr-side hdr-home-only">
-        <button class="icon-btn" onclick="openMenu()" aria-label="القائمة">
-          <svg viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
-        </button>
+<body data-page="home">
+<div class="ann">شحن مجاني للطلبات فوق 2,500 ج.م · المعاينة قبل الاستلام · خصم 10% بكود <b>ALVERO10</b></div>
+<header class="hdr">
+  <div class="hdr-in">
+    <button class="menu-btn" data-drawer-open aria-label="القائمة"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    <a href="index.html" class="brand">ALVERO</a>
+    <nav class="nav">
+      <a href="#products">الموديلات</a>
+      <a href="#quality">الخامة</a>
+      <a href="#faq">الأسئلة الشائعة</a>
+    </nav>
+    <a class="btn btn-dark hdr-cta" href="#products">اختار موديلك</a>
+    <div class="hdr-side">
+      <a class="icon-link" href="https://wa.me/201279459226" target="_blank" rel="noopener" aria-label="واتساب"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 11.6a8.4 8.4 0 0 1-12.3 7.4L3.5 20.5l1.5-4.6A8.4 8.4 0 1 1 20.5 11.6Z"/><path d="M8.6 8.7c.3-.6.6-.6.9-.6h.6c.2 0 .4 0 .6.5l.7 1.7c.1.2 0 .4-.1.6l-.4.5c-.1.1-.3.3-.1.6.4.7 1 1.3 1.7 1.7.3.2.4 0 .6-.1l.5-.5c.1-.2.3-.2.5-.1l1.7.8c.2.1.4.2.4.4 0 .3 0 .9-.3 1.3-.3.4-.9.8-1.6.8-1.2 0-2.9-.8-4.1-2s-2-2.9-2-4.1c0-.7.3-1.3.7-1.6Z" fill="currentColor" stroke="none"/></svg></a>
+    </div>
+  </div>
+</header>
+<div class="drawer" id="drawer">
+  <div class="drawer-bg" data-drawer-close></div>
+  <aside class="drawer-panel" aria-label="القائمة">
+    <div class="drawer-head">
+      <a href="index.html" class="brand">ALVERO</a>
+      <button class="menu-btn" data-drawer-close aria-label="إغلاق"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    </div>
+    <nav><a href="index.html">الرئيسية</a><a href="index.html#products">كل الموديلات</a><a href="index.html#quality">الخامة والتفاصيل</a><a href="index.html#faq">الأسئلة الشائعة</a></nav>
+    <div class="drawer-foot">
+      <a class="btn btn-mocha" href="https://wa.me/201279459226" target="_blank" rel="noopener">كلّمنا على واتساب</a>
+    </div>
+  </aside>
+</div>
+<main>
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <span class="chip">مجموعة الموسم 2026</span>
+        <h1>أناقة لا تتبع الموضة…<span>بل تصنعها</span></h1>
+        <p>هوديز ميلتون قطن تقيل بقصّات أوروبية دقيقة — تختار الموديل والمقاس، وتستلم وتشوف القطعة قبل ما تدفع.</p>
+        <div class="hero-cta">
+          <a class="btn btn-dark" href="#products">تسوق المجموعة</a>
+          <a class="btn btn-line" href="#quality">اعرف الخامة</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>8</b><span>موديلات</span></div>
+          <div><b>M – XXL</b><span>المقاسات</span></div>
+          <div><b>14 يوم</b><span>استبدال</span></div>
+        </div>
       </div>
-      <a href="#home" class="brand">ALVERO</a>
-      <div class="hdr-side">
-        <button class="lang-btn" onclick="toggleLang()" id="langToggle">EN</button>
-        <button class="icon-btn hdr-home-only" onclick="openSearch()" aria-label="بحث">
-          <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
-        </button>
-        <button class="icon-btn hdr-home-only" onclick="openWish()" aria-label="المفضلة">
-          <svg viewBox="0 0 24 24"><path d="M12 20s-7-4.5-7-9.5A3.8 3.8 0 0 1 12 7a3.8 3.8 0 0 1 7 3.5c0 5-7 9.5-7 9.5z"/></svg>
-          <span class="badge" id="wishBadge" style="display:none">0</span>
-        </button>
-        <button class="hdr-buy hdr-lp-only" onclick="buyFromLp()" id="hdrBuyBtn">اشتري الآن</button>
+      <div class="hero-media">
+        <figure>
+          <img src="ck-black.jpg" alt="هودي كالفن كلاين أسود" width="320" height="426" />
+          <figcaption class="hero-tag">من 850 ج.م</figcaption>
+        </figure>
+        <figure>
+          <img src="tommy-cream.jpg" alt="هودي تومي هيلفيغر بيج كريمي" width="320" height="426" loading="lazy" />
+        </figure>
       </div>
     </div>
-  </header>
+  </section>
 
-  <main id="app"></main>
+  <div class="feats">
+  <div class="feat"><svg viewBox="0 0 24 24"><rect x="2.5" y="6" width="19" height="12" rx="2"/><circle cx="12" cy="12" r="2.6"/></svg><div><b>دفع عند الاستلام</b><span>كاش للمندوب</span></div></div>
+  <div class="feat"><svg viewBox="0 0 24 24"><path d="M2 12s3.6-6 10-6 10 6 10 6-3.6 6-10 6S2 12 2 12Z"/><circle cx="12" cy="12" r="2.6"/></svg><div><b>معاينة قبل الدفع</b><span>تشوف القطعة والمقاس</span></div></div>
+  <div class="feat"><svg viewBox="0 0 24 24"><path d="M4 7.5 12 3l8 4.5v9L12 21l-8-4.5v-9Z"/><path d="M4 7.5 12 12l8-4.5M12 12v9"/></svg><div><b>ميلتون قطن تقيل</b><span>خامة دافية ومريحة</span></div></div>
+  <div class="feat"><svg viewBox="0 0 24 24"><path d="M3 7h10v9H3zM13 10h4l3 3v3h-7z"/><circle cx="6.5" cy="18" r="1.6"/><circle cx="16.5" cy="18" r="1.6"/></svg><div><b>شحن لكل المحافظات</b><span>من 60 ج.م</span></div></div>
+</div>
 
-  <footer>
+  <section class="sec" id="products">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">المجموعة</span>
+        <h2 class="sec-title">كل الهوديز — 8 موديلات</h2>
+        <p class="sec-sub">اختار الموديل واضغط على الكارت — كل موديل ليه صفحته ومقاساته وسعره.</p>
+      </div>
+      <div class="grid">
+      <a class="pcard" href="ck-black.html">
+        <div class="pmedia">
+          <img src="ck-black.jpg" alt="هودي كالفن كلاين أسود" width="320" height="426" loading="lazy" />
+          <span class="disc">-23%</span>
+        </div>
+        <div class="pbody">
+          <div class="pcat">كالفن كلاين</div>
+          <h3 class="pname">هودي كالفن كلاين أسود</h3>
+          <div class="price"><b>850 ج.م</b><s>1,100 ج.م</s></div>
+          <span class="pbtn">اطلب الآن</span>
+        </div>
+      </a>
+      <a class="pcard" href="tommy-cream.html">
+        <div class="pmedia">
+          <img src="tommy-cream.jpg" alt="هودي تومي هيلفيغر بيج كريمي" width="320" height="426" loading="lazy" />
+          <span class="disc">-23%</span>
+        </div>
+        <div class="pbody">
+          <div class="pcat">تومي هيلفيغر</div>
+          <h3 class="pname">هودي تومي هيلفيغر بيج كريمي</h3>
+          <div class="price"><b>890 ج.م</b><s>1,150 ج.م</s></div>
+          <span class="pbtn">اطلب الآن</span>
+        </div>
+      </a>
+      <a class="pcard" href="polo-black.html">
+        <div class="pmedia">
+          <img src="polo-black.jpg" alt="هودي بولو رالف لورين أسود" width="320" height="426" loading="lazy" />
+          <span class="disc">-23%</span>
+        </div>
+        <div class="pbody">
+          <div class="pcat">بولو رالف لورين</div>
+          <h3 class="pname">هودي بولو رالف لورين أسود</h3>
+          <div class="price"><b>850 ج.م</b><s>1,100 ج.م</s></div>
+          <span class="pbtn">اطلب الآن</span>
+        </div>
+      </a>
+      <a class="pcard" href="zegna-green.html">
+        <div class="pmedia">
+          <img src="zegna-green.jpg" alt="هودي زينيا أخضر داكن" width="320" height="426" loading="lazy" />
+          <span class="disc">-22%</span>
+        </div>
+        <div class="pbody">
+          <div class="pcat">زينيا</div>
+          <h3 class="pname">هودي زينيا أخضر داكن</h3>
+          <div class="price"><b>870 ج.م</b><s>1,120 ج.م</s></div>
+          <span class="pbtn">اطلب الآن</span>
+        </div>
+      </a>
+      <a class="pcard" href="lv-white.html">
+        <div class="pmedia">
+          <img src="lv-white.jpg" alt="هودي لويس فيتون أبيض" width="320" height="426" loading="lazy" />
+          <span class="disc">-23%</span>
+        </div>
+        <div class="pbody">
+          <div class="pcat">لويس فيتون</div>
+          <h3 class="pname">هودي لويس فيتون أبيض</h3>
+          <div class="price"><b>850 ج.م</b><s>1,100 ج.م</s></div>
+          <span class="pbtn">اطلب الآن</span>
+        </div>
+      </a>
+      <a class="pcard" href="zara-black.html">
+        <div class="pmedia">
+          <img src="zara-black.jpg" alt="هودي زارا أسود" width="320" height="426" loading="lazy" />
+          <span class="disc">-23%</span>
+        </div>
+        <div class="pbody">
+          <div class="pcat">زارا</div>
+          <h3 class="pname">هودي زارا أسود</h3>
+          <div class="price"><b>890 ج.م</b><s>1,150 ج.م</s></div>
+          <span class="pbtn">اطلب الآن</span>
+        </div>
+      </a>
+      <a class="pcard" href="hollister-grey.html">
+        <div class="pmedia">
+          <img src="hollister-grey.jpg" alt="هودي هولستر رمادي" width="320" height="426" loading="lazy" />
+          <span class="disc">-23%</span>
+        </div>
+        <div class="pbody">
+          <div class="pcat">هولستر</div>
+          <h3 class="pname">هودي هولستر رمادي</h3>
+          <div class="price"><b>850 ج.م</b><s>1,100 ج.م</s></div>
+          <span class="pbtn">اطلب الآن</span>
+        </div>
+      </a>
+      <a class="pcard" href="armani-black.html">
+        <div class="pmedia">
+          <img src="armani-black.jpg" alt="هودي إمبوريو أرماني أسود" width="320" height="426" loading="lazy" />
+          <span class="disc">-22%</span>
+        </div>
+        <div class="pbody">
+          <div class="pcat">إمبوريو أرماني</div>
+          <h3 class="pname">هودي إمبوريو أرماني أسود</h3>
+          <div class="price"><b>870 ج.م</b><s>1,120 ج.م</s></div>
+          <span class="pbtn">اطلب الآن</span>
+        </div>
+      </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="quality">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">الخامة والتفاصيل</span>
+        <h2 class="sec-title">ليه هوديز ALVERO؟</h2>
+      </div>
+      <div class="details">
+        <div class="detail"><svg viewBox="0 0 24 24"><path d="M4 7.5 12 3l8 4.5v9L12 21l-8-4.5v-9Z"/><path d="M4 7.5 12 12l8-4.5M12 12v9"/></svg><div><b>ميلتون قطن تقيل</b><p>ملمس ناعم من جوّه ودفء من غير تقل، وثابت بعد الغسيل.</p></div></div>
+        <div class="detail"><svg viewBox="0 0 24 24"><rect x="2.5" y="8" width="19" height="8" rx="1.5"/><path d="M7 8v3M11 8v4M15 8v3M19 8v4"/></svg><div><b>قصّة عصرية مريحة</b><p>من M لحد XXL — واسعة من الصدر ومظبوطة من الكتف.</p></div></div>
+        <div class="detail"><svg viewBox="0 0 24 24"><path d="M2 12s3.6-6 10-6 10 6 10 6-3.6 6-10 6S2 12 2 12Z"/><circle cx="12" cy="12" r="2.6"/></svg><div><b>معاينة قبل الدفع</b><p>تستلم، تقيس، وتشوف الخامة — وبعدها تدفع للمندوب.</p></div></div>
+        <div class="detail"><svg viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-2.6-5.9M20 4v4h-4"/></svg><div><b>استبدال 14 يوم</b><p>طالما القطعة بحالتها الأصلية والتاج لسه عليها.</p></div></div>
+      </div>
+      <div class="support">
+        <div>
+          <h3>مش عارف تختار مقاسك؟</h3>
+          <p>كلّمنا على واتساب ونساعدك تختار المقاس المناسب قبل الطلب.</p>
+        </div>
+        <a class="btn" href="https://wa.me/201279459226" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 11.6a8.4 8.4 0 0 1-12.3 7.4L3.5 20.5l1.5-4.6A8.4 8.4 0 1 1 20.5 11.6Z"/><path d="M8.6 8.7c.3-.6.6-.6.9-.6h.6c.2 0 .4 0 .6.5l.7 1.7c.1.2 0 .4-.1.6l-.4.5c-.1.1-.3.3-.1.6.4.7 1 1.3 1.7 1.7.3.2.4 0 .6-.1l.5-.5c.1-.2.3-.2.5-.1l1.7.8c.2.1.4.2.4.4 0 .3 0 .9-.3 1.3-.3.4-.9.8-1.6.8-1.2 0-2.9-.8-4.1-2s-2-2.9-2-4.1c0-.7.3-1.3.7-1.6Z" fill="currentColor" stroke="none"/></svg> كلّمنا على واتساب</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="faq">
+    <div class="wrap" style="max-width:760px">
+      <div class="sec-head">
+        <span class="eyebrow">قبل الطلب</span>
+        <h2 class="sec-title">أسئلة بتتكرر</h2>
+      </div>
+      <div class="faq">
+      <details open>
+        <summary>أقدر أعاين قبل ما أدفع؟</summary>
+        <p>نعم، الدفع عند الاستلام. المندوب بيستنى لما تعاين القطعة والمقاس وتتأكد من الخامة، وبعدها تدفع.</p>
+      </details>      <details>
+        <summary>إيه المقاسات المتوفرة؟</summary>
+        <p>المقاسات: M و L و XL و XXL، بقصّة عصرية مريحة. لو مش متأكد من مقاسك كلّمنا على واتساب قبل الطلب ونساعدك تختار.</p>
+      </details>      <details>
+        <summary>الشحن بيوصل إمتى وكام؟</summary>
+        <p>بنشحن لكل محافظات مصر: القاهرة والجيزة 60 ج.م، الإسكندرية 70 ج.م، الدلتا ومدن القناة 80 ج.م، الصعيد والبحر الأحمر 95 ج.م — ومجاني على الطلبات فوق 2,500 ج.م. ميعاد التوصيل بنأكده معاك على واتساب بعد الطلب.</p>
+      </details>      <details>
+        <summary>ينفع أستبدل أو أرجّع؟</summary>
+        <p>نعم، استبدال أو استرجاع خلال 14 يوم من الاستلام، طالما القطعة بحالتها الأصلية والتاج لسه عليها.</p>
+      </details>      <details>
+        <summary>إزاي أطلب؟</summary>
+        <p>اختار الموديل، ادخل صفحته، اختار المقاس والكمية، اكتب بياناتك، واضغط «تأكيد الطلب» — الطلب بيتبعت على واتساب على طول برقم الطلب.</p>
+      </details>      <details>
+        <summary>عندكم أكواد خصم؟</summary>
+        <p>أيوه: كود ALVERO10 بخصم 10%، وكود WELCOME15 بخصم 15% — تكتبه في خانة الكود قبل تأكيد الطلب.</p>
+      </details>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="foot">
+  <div class="wrap">
     <div class="foot-grid">
       <div>
         <div class="foot-brand">ALVERO</div>
-        <p id="footDesc"></p>
+        <p>هوديز ميلتون قطن تقيل بقصّات عصرية — دفع عند الاستلام ومعاينة قبل الدفع، وشحن لكل محافظات مصر.</p>
       </div>
       <div>
-        <h4 id="footLinksTitle"></h4>
-        <div class="foot-links">
-          <a href="#home" id="footHome"></a>
-          <a href="#shop" id="footShop"></a>
-          <a href="#track" id="footTrack"></a>
-          <a href="#contact" id="footContact"></a>
-        </div>
+        <h4>الموديلات</h4>
+        <ul><li><a href="ck-black.html">هودي كالفن كلاين أسود</a></li><li><a href="tommy-cream.html">هودي تومي هيلفيغر بيج كريمي</a></li><li><a href="polo-black.html">هودي بولو رالف لورين أسود</a></li><li><a href="zegna-green.html">هودي زينيا أخضر داكن</a></li></ul>
       </div>
       <div>
-        <h4 id="footPoliciesTitle"></h4>
-        <p id="footPolicies"></p>
-        <p id="footerWa" style="margin-top:6px"></p>
+        <h4>روابط</h4>
+        <ul>
+          <li><a href="index.html">الرئيسية</a></li>
+          <li><a href="index.html#products">كل الموديلات</a></li>
+          <li><a href="index.html#quality">الخامة والتفاصيل</a></li>
+          <li><a href="index.html#faq">الأسئلة الشائعة</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>التواصل</h4>
+        <ul>
+          <li><a href="https://wa.me/201279459226" target="_blank" rel="noopener">واتساب <span dir="ltr">01279459226</span></a></li>
+          <li><span>الإسكندرية، مصر</span></li>
+          <li><span>الدفع عند الاستلام</span></li>
+        </ul>
       </div>
     </div>
-    <p class="copy">© 2026 ALVERO Menswear. All rights reserved.</p>
-  </footer>
-
-  <div class="toast" id="toast"></div>
-
-  <!-- قائمة الهامبرجر -->
-  <div class="ov" id="menuOv">
-    <div class="ov-bg" onclick="closeOv('menuOv')"></div>
-    <div class="side">
-      <div class="nav-head">
-        <span class="serif" style="font-size:19px;letter-spacing:.26em">ALVERO</span>
-        <button class="x-btn" onclick="closeOv('menuOv')">✕</button>
-      </div>
-      <div id="menuLinks" style="overflow-y:auto"></div>
-    </div>
+    <div class="foot-bottom">© <span data-year>2026</span> ALVERO — جميع الحقوق محفوظة</div>
   </div>
-
-  <!-- البحث -->
-  <div class="ov" id="searchOv">
-    <div class="ov-bg" onclick="closeOv('searchOv')"></div>
-    <div class="search-panel">
-      <div style="display:flex;gap:8px;align-items:center;margin-bottom:14px">
-        <input class="search-input" id="searchInput" placeholder="" oninput="runSearch()" />
-        <button class="x-btn" onclick="closeOv('searchOv')">✕</button>
-      </div>
-      <div id="searchResults"></div>
-    </div>
-  </div>
-
-  <!-- المفضلة -->
-  <div class="ov" id="wishOv">
-    <div class="ov-bg" onclick="closeOv('wishOv')"></div>
-    <div class="sheet">
-      <div class="sheet-head"><h3 id="wishTitle"></h3><button class="x-btn" onclick="closeOv('wishOv')">✕</button></div>
-      <div class="sheet-body" id="wishBody"></div>
-    </div>
-  </div>
-
-  <!-- السلة -->
-  <div class="ov" id="cartOv">
-    <div class="ov-bg" onclick="closeOv('cartOv')"></div>
-    <div class="sheet">
-      <div class="sheet-head"><h3 id="cartTitle"></h3><button class="x-btn" onclick="closeOv('cartOv')">✕</button></div>
-      <div class="sheet-body" id="cartBody"></div>
-    </div>
-  </div>
-
-  <!-- الطلب -->
-  <div class="ov" id="orderOv">
-    <div class="ov-bg" onclick="closeOv('orderOv')"></div>
-    <div class="sheet">
-      <div class="sheet-head"><h3 id="orderHead"></h3><button class="x-btn" onclick="closeOv('orderOv')">✕</button></div>
-      <div class="sheet-body" id="orderBody"></div>
-    </div>
-  </div>
-
-  <!-- دليل المقاسات -->
-  <div class="ov" id="sizeOv">
-    <div class="ov-bg" onclick="closeOv('sizeOv')"></div>
-    <div class="sheet">
-      <div class="sheet-head"><h3 id="sizeTitle"></h3><button class="x-btn" onclick="closeOv('sizeOv')">✕</button></div>
-      <div class="sheet-body">
-        <table>
-          <thead><tr><th>SIZE</th><th>الصدر (سم)</th><th>الطول (سم)</th><th>الوزن (كجم)</th></tr></thead>
-          <tbody>
-            <tr><td>S</td><td>92 - 96</td><td>68</td><td>55 - 65</td></tr>
-            <tr><td>M</td><td>98 - 102</td><td>70</td><td>66 - 76</td></tr>
-            <tr><td>L</td><td>104 - 108</td><td>72</td><td>77 - 88</td></tr>
-            <tr><td>XL</td><td>110 - 116</td><td>74</td><td>89 - 102</td></tr>
-            <tr><td>XXL</td><td>118 - 124</td><td>76</td><td>103 - 115</td></tr>
-          </tbody>
-        </table>
-      </div>
-    </div>
-  </div>
-
-  <script>
-    /* ============================================================
-       ALVERO — كل حاجة تتظبط من هنا
-       ============================================================ */
-    const STORE = {
-      // رقم واتساب المتجر بالصيغة الدولية بدون + وبدون مسافات (مثال: 201012345678)
-      merchantWhatsApp: '201279459226',
-      // اختياري: رابط يستقبل الأوردرات (POST JSON) — لو فاضي، الأوردر بيروح واتساب بس
-      orderEndpoint: '',
-      email: '',
-      instagram: '',
-      cityAr: 'الإسكندرية',
-      cityEn: 'Alexandria',
-      freeShippingOver: 2500,
-      // صورة الهيرو في الصفحة الرئيسية — استبدلها بصورة المتجر
-      heroImg: 'https://images.unsplash.com/photo-1617137968427-85924c800a22?auto=format&fit=crop&w=1200&h=1500&q=85'
-    };
-
-    const ADMIN_PIN = 'ALVERO2026';
-    const CART_KEY = 'alvero_cart_v1';
-    const ORDERS_KEY = 'alvero_orders_v1';
-    const PENDING_KEY = 'alvero_pending_v1';
-    const WISH_KEY = 'alvero_wish_v1';
-
-    /* مصاريف الشحن حسب المحافظة (ج.م) — عدّلها زي ما تحب */
-    const GOV_SHIPPING = {
-      'القاهرة': 60, 'الجيزة': 60, 'الإسكندرية': 70, 'الدلتا ومدن القناة': 80, 'الصعيد والبحر الأحمر': 95
-    };
-
-    /* ألوان المنتجات — الاسم زي ما هو مكتوب في بيانات المنتج */
-    const COLOR_HEX = {
-      'أسود فحمي': '#2B2B29', 'بني موكا': '#6B4B36', 'بيج حجري': '#C9BBA6',
-      'أبيض نقي': '#F6F6F3', 'كريمي': '#EDE4D4', 'أسود': '#1F1F1D',
-      'بيج': '#D3C4AC', 'بني': '#7A5136', 'رمادي': '#8A8A86'
-    };
-    function colorHex(name) { return COLOR_HEX[name] || '#CFC6B8'; }
-
-    /* ============================================================
-       النصوص (عربي / إنجليزي)
-       ============================================================ */
-    const I18N = {
-      ar: {
-        ann: 'شحن مجاني للطلبات فوق 2,500 ج.م · المعاينة قبل الاستلام · <b>خصم 10% بكود ALVERO10</b>',
-        menu: 'القائمة', search: 'بحث', wish: 'المفضلة', cart: 'السلة',
-        nav_home: 'الرئيسية', nav_shop: 'كل المنتجات', nav_new: 'وصل حديثاً', nav_best: 'الأكثر مبيعاً',
-        nav_faq: 'الأسئلة الشائعة', nav_track: 'تتبع الطلب', nav_contact: 'تواصل معنا', nav_admin: 'لوحة المتجر',
-        hero_title: 'أناقة لا تتبع الموضة… بل تصنعها.', hero_shop: 'تسوق الآن', hero_lp: 'صفحة الهبوط', hero_chip: 'مجموعة الموسم 2026', hero_sub: 'قصّات أوروبية دقيقة، خامات طبيعية مختارة، وتفاصيل مكتملة لتُدوم.',
-        f1t: 'الدفع عند الاستلام', f1s: 'مع المعاينة قبل الدفع',
-        f2t: 'شحن لجميع المحافظات', f2s: 'خلال 2 إلى 4 أيام عمل',
-        f3t: 'شحن مجاني', f3s: 'للطلبات فوق 2,500 ج.م',
-        f4t: 'استبدال خلال 14 يومًا', f4s: 'بكل سهولة وبدون تعقيد',
-        new_eyebrow: 'وصل حديثاً', new_title: 'أحدث تشكيلات ALVERO', view_all: 'عرض الكل',
-        best_eyebrow: 'اختيارات العملاء', best_title: 'الأكثر مبيعاً',
-        details: 'تفاصيل', buy: 'الشراء', currency: 'ج.م',
-        faq_title: 'الأسئلة الشائعة',
-        q1: 'كم مدة التوصيل؟', a1: 'يصل الطلب خلال 2 إلى 4 أيام عمل لجميع محافظات مصر.',
-        q2: 'هل متاح المعاينة قبل الاستلام؟', a2: 'أيوه، بتعاين القطعة قبل ما تدفع للمندوب.',
-        q3: 'ما هي سياسة الاستبدال والاسترجاع؟', a3: 'الاستبدال خلال 14 يوم من الاستلام بشرط إن القطعة ما اتستخدمتش وفاتورتها معاها.',
-        q4: 'الدفع إزاي؟', a4: 'الدفع كاش عند الاستلام. مفيش دفع أونلاين.',
-        more_title: 'موديلات أخرى من ALVERO',
-        lp_cta: 'اشتري الآن – الدفع عند الاستلام', lp_buy: 'اشتري الآن – طلب مباشر',
-        lp_note: 'معاينة قبل الاستلام · استبدال خلال 14 يوم · الدفع عند الاستلام',
-        color: 'اللون', size: 'المقاس', size_guide: 'دليل المقاسات', in_stock: 'متوفر في المخزون',
-        piece: 'قطعة', save: 'وفر', price_label: 'السعر', add_cart: 'أضف للسلة',
-        cart_title: 'سلة المشتريات', cart_empty: 'السلة فاضية حالياً.', subtotal: 'المجموع الفرعي',
-        shipping: 'الشحن', total: 'الإجمالي', checkout: 'إتمام الطلب', free_ship_ok: 'الشحن مجاني على الأوردر ده',
-        free_ship_left: 'ناقصك {n} ج.م وتاخد شحن مجاني',
-        order_title: 'إتمام الطلب – الدفع عند الاستلام', direct: 'طلب مباشر',
-        lbl_name: 'الاسم الكامل *', lbl_phone: 'رقم الهاتف *', lbl_gov: 'المحافظة *',
-        lbl_addr: 'العنوان بالتفصيل *', lbl_coupon: 'كود الخصم', apply: 'تطبيق',
-        confirm: 'تأكيد الطلب', free: 'مجاني', discount: 'الخصم',
-        done_sent: 'طلبك اتبعت ✓', done_saved: 'طلبك محفوظ ✓', order_no: 'رقم الأوردر',
-        done_txt_sent: 'فتحنا واتساب المتجر بالطلب كامل — دوس إرسال هناك وخلاص.',
-        done_txt_saved: 'الطلب متسجل على الجهاز ده. دوس الزر تحت وابعته للمتجر على واتساب.',
-        open_wa: 'افتح واتساب', send_wa: 'ابعت الطلب على واتساب', copy: 'انسخ تفاصيل الطلب',
-        close: 'تمم', keep_no: 'احتفظ برقم الطلب — تتابع بيه من «تتبع الطلب».',
-        wish_title: 'المفضلة', wish_empty: 'لسه مفيش حاجة في المفضلة.', search_ph: 'ابحث عن منتج…',
-        search_none: 'مفيش نتائج مطابقة.', added: 'تمت الإضافة للسلة', removed: 'اتشالت من السلة',
-        out_stock: 'المنتج غير متوفر حالياً',
-        foot_desc: 'علامة أزياء رجالية مستوحاة من الأناقة الأوروبية الحديثة. خامات مختارة وتفاصيل صُممت لتدوم.',
-        foot_links: 'روابط سريعة', foot_policies: 'السياسات والدعم',
-        foot_pol: 'استبدال خلال 14 يوم · الدفع عند الاستلام مع المعاينة',
-        track_title: 'تتبع الطلب', contact_title: 'تواصل معنا', admin_title: 'لوحة المتجر',
-        track_ph: 'ALV-123456', search_btn: 'بحث'
-      },
-      en: {
-        ann: 'Free shipping over EGP 2,500 · Inspect before you pay · <b>10% off with code ALVERO10</b>',
-        menu: 'Menu', search: 'Search', wish: 'Wishlist', cart: 'Bag',
-        nav_home: 'Home', nav_shop: 'All Products', nav_new: 'New In', nav_best: 'Bestsellers',
-        nav_faq: 'FAQ', nav_track: 'Track Order', nav_contact: 'Contact', nav_admin: 'Store Admin',
-        hero_title: 'Elegance that sets trends, never follows them.', hero_shop: 'Shop Now', hero_lp: 'Landing Page', hero_chip: 'Season 2026 collection', hero_sub: 'Precise European cuts, selected natural fabrics, and finished details built to last.',
-        f1t: 'Cash on delivery', f1s: 'Inspect before you pay',
-        f2t: 'Shipping to all governorates', f2s: 'Within 2 to 4 working days',
-        f3t: 'Free shipping', f3s: 'On orders over EGP 2,500',
-        f4t: '14-day exchange', f4s: 'Simple and straightforward',
-        new_eyebrow: 'New in', new_title: 'The latest ALVERO edits', view_all: 'View all',
-        best_eyebrow: 'Customer picks', best_title: 'Bestsellers',
-        details: 'Details', buy: 'Buy', currency: 'EGP',
-        faq_title: 'Frequently asked',
-        q1: 'How long is delivery?', a1: 'Orders arrive within 2 to 4 working days across Egypt.',
-        q2: 'Can I inspect before paying?', a2: 'Yes — check the piece with the courier before you pay.',
-        q3: 'What is the exchange policy?', a3: 'Exchange within 14 days of delivery, unworn and with the invoice.',
-        q4: 'How do I pay?', a4: 'Cash on delivery. No online payment.',
-        more_title: 'More from ALVERO',
-        lp_cta: 'Buy now – cash on delivery', lp_buy: 'Buy now – direct order',
-        lp_note: 'Inspect before delivery · 14-day exchange · Cash on delivery',
-        color: 'Colour', size: 'Size', size_guide: 'Size guide', in_stock: 'In stock',
-        piece: 'pcs', save: 'Save', price_label: 'Price', add_cart: 'Add to bag',
-        cart_title: 'Shopping bag', cart_empty: 'Your bag is empty.', subtotal: 'Subtotal',
-        shipping: 'Shipping', total: 'Total', checkout: 'Checkout', free_ship_ok: 'Free shipping on this order',
-        free_ship_left: 'EGP {n} more for free shipping',
-        order_title: 'Checkout – cash on delivery', direct: 'Direct order',
-        lbl_name: 'Full name *', lbl_phone: 'Phone number *', lbl_gov: 'Governorate *',
-        lbl_addr: 'Detailed address *', lbl_coupon: 'Promo code', apply: 'Apply',
-        confirm: 'Confirm order', free: 'Free', discount: 'Discount',
-        done_sent: 'Order sent ✓', done_saved: 'Order saved ✓', order_no: 'Order number',
-        done_txt_sent: 'We opened WhatsApp with the full order — just press send.',
-        done_txt_saved: 'The order is saved on this device. Use the button below to send it on WhatsApp.',
-        open_wa: 'Open WhatsApp', send_wa: 'Send order on WhatsApp', copy: 'Copy order details',
-        close: 'Done', keep_no: 'Keep your order number — track it from “Track order”.',
-        wish_title: 'Wishlist', wish_empty: 'Nothing saved yet.', search_ph: 'Search a product…',
-        search_none: 'No matching products.', added: 'Added to bag', removed: 'Removed',
-        out_stock: 'Out of stock',
-        foot_desc: 'Modern European-inspired menswear. Curated fabrics and details built to last.',
-        foot_links: 'Quick links', foot_policies: 'Policies & support',
-        foot_pol: '14-day exchange · Cash on delivery with inspection',
-        track_title: 'Track order', contact_title: 'Contact', admin_title: 'Store admin',
-        track_ph: 'ALV-123456', search_btn: 'Search'
-      }
-    };
-
-    /* ============================================================
-       المنتجات — عدّل الأسعار والأسماء والصور من هنا
-       img: رابط الصورة الرئيسية (نفس المقاس 4:5)
-       ============================================================ */
-    const SEED_DB = {
-      coupons: { ALVERO10: 0.10, WELCOME15: 0.15 },
-      products: [
-        {
-          id: 'p1', slug: 'tailored-wool-coat', category: 'معاطف', categoryEn: 'Coats',
-          nameAr: 'معطف صوف أوروبي فاخر', nameEn: 'Tailored Wool Overcoat',
-          price: 2450, oldPrice: 2950, stock: 12,
-          colors: ['أسود فحمي', 'بني موكا', 'بيج حجري'], sizes: ['S', 'M', 'L', 'XL'],
-          img: 'https://images.unsplash.com/photo-1617137968427-85924c800a22?auto=format&fit=crop&w=900&h=1125&q=80',
-          descAr: 'معطف شتوي بقصّة أوروبية محددة وخامة صوف مخلوطة عالية الكثافة تمنحك دفئاً وحضوراً استثنائياً.',
-          descEn: 'Structured winter overcoat in a dense wool blend, built for warmth and presence.',
-          lpHeadlineAr: 'دفء وفخامة أوروبية في قطعة واحدة', lpHeadlineEn: 'European warmth and luxury in one piece',
-          lpSubAr: 'قصّة محددة وخامة تقيلة تفضل شبه جديدة مع الاستخدام.', lpSubEn: 'A sharp cut in a heavyweight cloth that holds its shape.',
-          features: ['صوف مخلوط عالي الكثافة', 'قصّة أوروبية محددة', 'بطانة كاملة للدفء']
-        },
-        {
-          id: 'p2', slug: 'egyptian-cotton-shirt', category: 'قمصان', categoryEn: 'Shirts',
-          nameAr: 'قميص قطن مصري فاخر', nameEn: 'Egyptian Cotton Shirt',
-          price: 890, oldPrice: 1150, stock: 24,
-          colors: ['أبيض نقي', 'كريمي', 'أسود فحمي'], sizes: ['S', 'M', 'L', 'XL'],
-          img: 'https://images.unsplash.com/photo-1596755094514-f87e34085b2c?auto=format&fit=crop&w=900&h=1125&q=80',
-          descAr: 'قميص منسوج من القطن المصري طويل التيلة بلمسة حريرية ناعمة ومقاومة للتجعد طوال اليوم.',
-          descEn: 'Crisp long-staple Egyptian cotton with a soft handle that resists creasing all day.',
-          lpHeadlineAr: 'القميص الأساسي الذي لا غنى عنه في خزانتك', lpHeadlineEn: 'The essential crisp shirt for every wardrobe',
-          lpSubAr: 'قطن مصري طويل التيلة، تقفيل نضيف، ويفضل مظبوط طول اليوم.', lpSubEn: 'Long-staple cotton, clean finishing, sharp all day.',
-          features: ['قطن مصري طويل التيلة', 'لمسة حريرية ناعمة', 'مقاوم للتجعد طول اليوم']
-        },
-        {
-          id: 'p3', slug: 'minimal-heavy-hoodie', category: 'كاجوال', categoryEn: 'Casual',
-          nameAr: 'هودي أوفر سايز ثقيل', nameEn: 'Minimal Heavyweight Hoodie',
-          price: 1190, oldPrice: 1450, stock: 18,
-          colors: ['أسود فحمي', 'بني موكا'], sizes: ['M', 'L', 'XL'],
-          img: 'https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=900&h=1125&q=80',
-          descAr: 'هودي ميلتون تقيل 420 جرام بقصّة مريحة عصرية وتقفيل دقيق يناسب الإطلالات اليومية الراقية.',
-          descEn: '420 GSM heavyweight cotton fleece hoodie with clean minimalist lines.',
-          lpHeadlineAr: 'راحة فائقة بستايل أوروبي هادئ', lpHeadlineEn: 'Elevated comfort with minimalist lines',
-          lpSubAr: 'ميلتون 420 جرام، دافي ومريح، ومناسب لكل يوم.', lpSubEn: '420 GSM fleece — warm, easy, everyday.',
-          features: ['ميلتون 420 جرام', 'قصّة أوفر سايز مريحة', 'تقفيل دقيق ومتين']
-        },
-        {
-          id: 'p4', slug: 'pleated-trouser', category: 'بناطيل', categoryEn: 'Trousers',
-          nameAr: 'بنطلون بليسيه رسمي مريح', nameEn: 'Pleated Tailored Trousers',
-          price: 1050, oldPrice: 1300, stock: 15,
-          colors: ['بيج حجري', 'أسود فحمي'], sizes: ['S', 'M', 'L', 'XL'],
-          img: 'https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?auto=format&fit=crop&w=900&h=1125&q=80',
-          descAr: 'بنطلون بكسرات أمامية أنيقة ينسدل بانسيابية مع خصر مريح يجمع بين الرسمية والعملية.',
-          descEn: 'Relaxed pleated trousers that drape cleanly from morning to evening.',
-          lpHeadlineAr: 'إطلالة مرتبة من الصباح حتى المساء', lpHeadlineEn: 'Effortlessly polished all day',
-          lpSubAr: 'كسرات أمامية وخصر مريح يخلي القطعة رسمية وعملية في نفس الوقت.', lpSubEn: 'Front pleats and a comfortable waist — formal and practical at once.',
-          features: ['كسرات أمامية أنيقة', 'خصر مريح', 'قماش ينسدل بانسيابية']
-        }
-      ]
-    };
-
-    /* ============================================================
-       حالة الصفحة
-       ============================================================ */
-    let lang = 'ar';
-    let cart = loadCart();
-    let wish = loadWish();
-    let activeOrderItems = [];
-    let lastOrder = null;
-    let isSubmitting = false;
-    let lpState = { pid: null, color: '', size: '', qty: 1, img: 0 };
-    const db = SEED_DB;
-
-    function t(k) { return (I18N[lang] && I18N[lang][k]) || k; }
-    function nm(p) { return lang === 'ar' ? p.nameAr : p.nameEn; }
-    function cat(p) { return lang === 'ar' ? p.category : (p.categoryEn || p.category); }
-    function money(n) { return Number(n).toLocaleString('en-US') + ' ' + t('currency'); }
-    function escapeHtml(str) {
-      return String(str ?? '').replace(/[&<>"']/g, s => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[s]));
-    }
-    function readJSON(key, fallback) {
-      try { const raw = localStorage.getItem(key); return raw ? JSON.parse(raw) : fallback; }
-      catch (e) { return fallback; }
-    }
-    function writeJSON(key, value) {
-      try { localStorage.setItem(key, JSON.stringify(value)); return true; }
-      catch (e) { return false; }
-    }
-    function showToast(msg) {
-      const el = document.getElementById('toast');
-      el.textContent = msg; el.classList.add('show');
-      clearTimeout(showToast._t);
-      showToast._t = setTimeout(() => el.classList.remove('show'), 2600);
-    }
-
-    /* ============================================================
-       السلة والمفضلة
-       ============================================================ */
-    function loadCart() { const c = readJSON(CART_KEY, []); return Array.isArray(c) ? c : []; }
-    function saveCart() { writeJSON(CART_KEY, cart); }
-    function loadWish() { const w = readJSON(WISH_KEY, []); return Array.isArray(w) ? w : []; }
-    function saveWish() { writeJSON(WISH_KEY, wish); }
-    function getOrders() { const o = readJSON(ORDERS_KEY, []); return Array.isArray(o) ? o : []; }
-    function saveOrders(list) { writeJSON(ORDERS_KEY, list.slice(0, 50)); }
-    function upsertOrder(order) {
-      const list = getOrders().filter(o => o.id !== order.id);
-      list.unshift(order);
-      saveOrders(list);
-    }
-    function findOrder(id) { return getOrders().find(o => o.id === id) || null; }
-    function getPending() { return readJSON(PENDING_KEY, null); }
-    function setPending(order) {
-      if (order) writeJSON(PENDING_KEY, order);
-      else { try { localStorage.removeItem(PENDING_KEY); } catch (e) {} }
-    }
-
-    /* ============================================================
-       واتساب
-       ============================================================ */
-    function waNumber() { return String(STORE.merchantWhatsApp || '').replace(/[^0-9]/g, ''); }
-    function hasWhatsApp() { return waNumber().length >= 8; }
-    function waLink(text) { return 'https://wa.me/' + waNumber() + '?text=' + encodeURIComponent(text); }
-
-    /* ============================================================
-       العدادات والهيدر
-       ============================================================ */
-    function cartCount() { return cart.reduce((s, i) => s + i.qty, 0); }
-    function updateBadges() {
-      const cc = cartCount();
-      const cb = document.getElementById('cartBadge');
-      if (cb) { cb.textContent = cc; cb.style.display = cc ? 'grid' : 'none'; }
-      const wb = document.getElementById('wishBadge');
-      if (wb) { wb.textContent = wish.length; wb.style.display = wish.length ? 'grid' : 'none'; }
-    }
-    function setHeaderMode(mode) {
-      const hdr = document.getElementById('hdr');
-      if (mode === 'lp') hdr.classList.add('lp'); else hdr.classList.remove('lp');
-    }
-    function renderStaticTexts() {
-      document.getElementById('annBar').innerHTML = t('ann');
-      document.getElementById('langToggle').textContent = lang === 'ar' ? 'EN' : 'AR';
-      document.getElementById('cartTitle').textContent = t('cart_title');
-      document.getElementById('wishTitle').textContent = t('wish_title');
-      document.getElementById('sizeTitle').textContent = t('size_guide');
-      document.getElementById('searchInput').placeholder = t('search_ph');
-      document.getElementById('footDesc').textContent = t('foot_desc');
-      document.getElementById('footLinksTitle').textContent = t('foot_links');
-      document.getElementById('footPoliciesTitle').textContent = t('foot_policies');
-      document.getElementById('footPolicies').textContent = t('foot_pol');
-      document.getElementById('footHome').textContent = t('nav_home');
-      document.getElementById('footShop').textContent = t('nav_shop');
-      document.getElementById('footTrack').textContent = t('nav_track');
-      document.getElementById('footContact').textContent = t('nav_contact');
-      document.getElementById('menuLinks').innerHTML = [
-        ['#home', t('nav_home')], ['#shop', t('nav_shop')], ['#home-new', t('nav_new')],
-        ['#home-best', t('nav_best')], ['#home-faq', t('nav_faq')], ['#track', t('nav_track')],
-        ['#contact', t('nav_contact')], ['#admin', t('nav_admin')]
-      ].map(([href, label]) => `<a href="${href}" onclick="closeOv('menuOv')">${label}</a>`).join('');
-      const fw = document.getElementById('footerWa');
-      fw.innerHTML = hasWhatsApp()
-        ? `<a href="${waLink(lang === 'ar' ? 'مرحبا، عندي استفسار عن منتجات ALVERO' : 'Hello, I have a question about ALVERO')}" target="_blank" rel="noopener" style="color:#C9A87C;text-decoration:underline;">${lang === 'ar' ? 'كلمنا على واتساب' : 'Chat on WhatsApp'}</a>`
-        : '';
-      document.getElementById('hdrBuyBtn').textContent = lang === 'ar' ? 'اشتري الآن' : 'Buy now';
-    }
-    function toggleLang() {
-      lang = lang === 'ar' ? 'en' : 'ar';
-      document.documentElement.lang = lang;
-      document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
-      renderStaticTexts();
-      router();
-    }
-
-    /* ============================================================
-       الطبقات (فتح/قفل)
-       ============================================================ */
-    function openOv(id) { document.getElementById(id).classList.add('open'); document.body.style.overflow = 'hidden'; }
-    function closeOv(id) { document.getElementById(id).classList.remove('open'); document.body.style.overflow = ''; }
-    function openMenu() { openOv('menuOv'); }
-    function openSearch() {
-      openOv('searchOv');
-      const inp = document.getElementById('searchInput');
-      inp.value = ''; runSearch();
-      setTimeout(() => inp.focus(), 60);
-    }
-    function runSearch() {
-      const q = (document.getElementById('searchInput').value || '').trim().toLowerCase();
-      const box = document.getElementById('searchResults');
-      if (!q) { box.innerHTML = `<p class="empty">${t('search_ph')}</p>`; return; }
-      const hits = db.products.filter(p =>
-        nm(p).toLowerCase().includes(q) || p.nameAr.includes(q) || p.nameEn.toLowerCase().includes(q) ||
-        p.category.includes(q) || (p.categoryEn || '').toLowerCase().includes(q)
-      );
-      box.innerHTML = hits.length
-        ? hits.map(p => `<a class="search-row" href="#lp/${p.slug}" onclick="closeOv('searchOv')">
-            <img src="${escapeHtml(p.img)}" alt="${escapeHtml(nm(p))}" />
-            <span><b>${escapeHtml(nm(p))}</b><span>${escapeHtml(cat(p))} · ${money(p.price)}</span></span>
-          </a>`).join('')
-        : `<p class="empty">${t('search_none')}</p>`;
-    }
-
-    /* ============================================================
-       المفضلة
-       ============================================================ */
-    function isWished(pid) { return wish.includes(pid); }
-    function toggleWish(pid, ev) {
-      if (ev) { ev.preventDefault(); ev.stopPropagation(); }
-      const i = wish.indexOf(pid);
-      if (i >= 0) wish.splice(i, 1); else wish.push(pid);
-      saveWish(); updateBadges();
-      document.querySelectorAll(`[data-wish="${pid}"]`).forEach(b => b.classList.toggle('on', isWished(pid)));
-      if (document.getElementById('wishOv').classList.contains('open')) renderWish();
-    }
-    function openWish() { renderWish(); openOv('wishOv'); }
-    function renderWish() {
-      const body = document.getElementById('wishBody');
-      if (!wish.length) { body.innerHTML = `<p class="empty">${t('wish_empty')}</p>`; return; }
-      body.innerHTML = wish.map(pid => {
-        const p = db.products.find(x => x.id === pid);
-        if (!p) return '';
-        return `<div class="line">
-          <img src="${escapeHtml(p.img)}" alt="${escapeHtml(nm(p))}" />
-          <div class="li"><b>${escapeHtml(nm(p))}</b><span>${escapeHtml(cat(p))}</span><div class="lp">${money(p.price)}</div></div>
-          <a class="btn-ghost" style="padding:7px 10px;font-size:11px" href="#lp/${p.slug}" onclick="closeOv('wishOv')">${t('details')}</a>
-          <button class="rm" onclick="toggleWish('${p.id}')" aria-label="remove">✕</button>
-        </div>`;
-      }).join('');
-    }
-
-    /* ============================================================
-       السلة
-       ============================================================ */
-    function addToCart(pid, color, size, qty) {
-      const p = db.products.find(x => x.id === pid);
-      if (!p || p.stock <= 0) { showToast(t('out_stock')); return; }
-      const c = color || p.colors[0];
-      const s = size || p.sizes[0];
-      const q = qty || 1;
-      const existing = cart.find(i => i.pid === pid && i.color === c && i.size === s);
-      if (existing) existing.qty += q;
-      else cart.push({ pid, color: c, size: s, qty: q });
-      saveCart(); updateBadges(); showToast(t('added'));
-    }
-    function changeQty(idx, delta) {
-      const item = cart[idx];
-      if (!item) return;
-      item.qty += delta;
-      if (item.qty < 1) cart.splice(idx, 1);
-      saveCart(); updateBadges(); renderCart();
-    }
-    function removeCartItem(idx) { cart.splice(idx, 1); saveCart(); updateBadges(); renderCart(); }
-    function openCart() { renderCart(); openOv('cartOv'); }
-    function cartSubtotal() { return cart.reduce((s, i) => { const p = db.products.find(x => x.id === i.pid); return s + (p ? p.price * i.qty : 0); }, 0); }
-    function renderCart() {
-      const body = document.getElementById('cartBody');
-      if (!cart.length) { body.innerHTML = `<p class="empty">${t('cart_empty')}</p>`; return; }
-      const sub = cartSubtotal();
-      const lines = cart.map((item, idx) => {
-        const p = db.products.find(x => x.id === item.pid);
-        if (!p) return '';
-        return `<div class="line">
-          <img src="${escapeHtml(p.img)}" alt="${escapeHtml(nm(p))}" />
-          <div class="li"><b>${escapeHtml(nm(p))}</b><span>${escapeHtml(item.color)} / ${escapeHtml(item.size)}</span><div class="lp">${money(p.price * item.qty)}</div></div>
-          <div class="qty"><button onclick="changeQty(${idx},1)">+</button><span>${item.qty}</span><button onclick="changeQty(${idx},-1)">−</button></div>
-          <button class="rm" onclick="removeCartItem(${idx})" aria-label="remove">✕</button>
-        </div>`;
-      }).join('');
-      const shipNote = sub >= STORE.freeShippingOver
-        ? `<div style="font-size:11px;color:var(--mocha);margin:10px 0">✓ ${t('free_ship_ok')}</div>`
-        : `<div style="font-size:11px;color:var(--muted);margin:10px 0">${t('free_ship_left').replace('{n}', (STORE.freeShippingOver - sub).toLocaleString('en-US'))}</div>`;
-      body.innerHTML = `${lines}
-        <div style="display:flex;justify-content:space-between;font-weight:600;font-size:13px;margin-top:14px"><span>${t('subtotal')}</span><span>${money(sub)}</span></div>
-        ${shipNote}
-        <button class="confirm-btn" onclick="startCheckoutFromCart()">${t('checkout')}</button>`;
-    }
-
-    /* ============================================================
-       مكوّنات مشتركة
-       ============================================================ */
-    function discPct(p) { return p.oldPrice ? Math.round((1 - p.price / p.oldPrice) * 100) : 0; }
-
-    function productCard(p) {
-      const pct = discPct(p);
-      return `<article class="pcard">
-        <a class="pcard-media" href="#lp/${p.slug}">
-          <img loading="lazy" src="${escapeHtml(p.img)}" alt="${escapeHtml(nm(p))}" />
-          <button class="wish-btn ${isWished(p.id) ? 'on' : ''}" data-wish="${p.id}" onclick="toggleWish('${p.id}', event)" aria-label="wishlist">
-            <svg viewBox="0 0 24 24"><path d="M12 20s-7-4.5-7-9.5A3.8 3.8 0 0 1 12 7a3.8 3.8 0 0 1 7 3.5c0 5-7 9.5-7 9.5z"/></svg>
-          </button>
-          ${pct ? `<span class="disc">${pct}%-</span>` : ''}
-        </a>
-        <div class="pcard-body">
-          <div class="pcat">${escapeHtml(cat(p))}</div>
-          <h3 class="pname">${escapeHtml(nm(p))}</h3>
-          <div class="swatches">${p.colors.map(c => `<i class="sw" style="background:${colorHex(c)}"></i>`).join('')}</div>
-          <div class="price"><b>${money(p.price)}</b>${p.oldPrice ? `<s>${money(p.oldPrice)}</s>` : ''}</div>
-          <div class="pcard-actions">
-            <a class="btn-ghost" href="#lp/${p.slug}">${t('details')}</a>
-            <button class="btn-dark" onclick="quickBuy('${p.id}')">${t('buy')}</button>
-          </div>
-        </div>
-      </article>`;
-    }
-
-    function secHead(eyebrow, title, link) {
-      return `<div class="sec-head">
-        <div><div class="sec-eyebrow">${eyebrow}</div><div class="sec-title">${title}</div></div>
-        ${link ? `<a class="sec-link" href="#shop">${t('view_all')}</a>` : ''}
-      </div>`;
-    }
-
-    function faqBlock() {
-      return `<section class="faq" id="faq">
-        <h2 class="faq-title">${t('faq_title')}</h2>
-        ${[1, 2, 3, 4].map(i => `<div class="faq-item">
-          <button class="faq-q" onclick="toggleFaq(this)"><span>${t('q' + i)}</span><span class="faq-sign">+</span></button>
-          <div class="faq-a">${t('a' + i)}</div>
-        </div>`).join('')}
-      </section>`;
-    }
-    function toggleFaq(btn) {
-      const item = btn.parentElement;
-      const open = item.classList.toggle('open');
-      btn.querySelector('.faq-sign').textContent = open ? '−' : '+';
-    }
-
-    function moreBlock(excludeId) {
-      const others = db.products.filter(p => p.id !== excludeId).slice(0, 3);
-      if (!others.length) return '';
-      return `<section class="sec">
-        ${secHead('ALVERO', t('more_title'), false)}
-        <div class="stack">${others.map(p => `<a class="scard" href="#lp/${p.slug}">
-          <div class="scard-media"><img loading="lazy" src="${escapeHtml(p.img)}" alt="${escapeHtml(nm(p))}" /></div>
-          <div class="scard-body"><h3>${escapeHtml(nm(p))}</h3><div class="price"><b>${money(p.price)}</b></div></div>
-        </a>`).join('')}</div>
-      </section>`;
-    }
-
-    /* ============================================================
-       الصفحة الرئيسية
-       ============================================================ */
-    function renderHome() {
-      setHeaderMode('home');
-      document.body.classList.remove('has-sticky');
-      const newOnes = db.products;
-      const best = db.products.slice().sort((a, b) => discPct(b) - discPct(a)).slice(0, 3);
-      return `
-      <section class="hero">
-        <img src="${escapeHtml(STORE.heroImg)}" alt="ALVERO" />
-        <div class="hero-in">
-          <div class="hero-chip">${t('hero_chip')}</div>
-          <h1>${t('hero_title')}</h1>
-          <p class="hero-sub">${t('hero_sub')}</p>
-          <div class="hero-actions">
-            <a class="btn-white" href="#shop">${t('hero_shop')}</a>
-            <a class="btn-line-white" href="#lp/${db.products[0].slug}">${t('hero_lp')}</a>
-          </div>
-        </div>
-      </section>
-
-      <section class="features">
-        ${[1, 2, 3, 4].map(i => `<div class="feature"><h3>${t('f' + i + 't')}</h3><p>${t('f' + i + 's')}</p></div>`).join('')}
-      </section>
-
-      <section class="sec" id="home-new">
-        ${secHead(t('new_eyebrow'), t('new_title'), true)}
-        <div class="grid2">${newOnes.map(productCard).join('')}</div>
-      </section>
-
-      <section class="sec" id="home-best">
-        ${secHead(t('best_eyebrow'), t('best_title'), false)}
-        <div class="scroller">${best.map(productCard).join('')}</div>
-      </section>
-
-      <section id="home-faq">${faqBlock()}</section>`;
-    }
-
-    /* ============================================================
-       صفحة المنتج (صفحة الهبوط)
-       ============================================================ */
-    function openLp(slug) {
-      const p = db.products.find(x => x.slug === slug);
-      if (!p) return null;
-      if (lpState.pid !== p.id) lpState = { pid: p.id, color: p.colors[0], size: p.sizes[0], qty: 1, img: 0 };
-      return p;
-    }
-    function renderLp(slug) {
-      const p = openLp(slug);
-      if (!p) return `<section class="page"><h2>${lang === 'ar' ? 'الصفحة غير متاحة' : 'Page not found'}</h2><a class="btn-dark" style="display:inline-block;padding:12px 18px;margin-top:12px" href="#home">${t('nav_home')}</a></section>`;
-      setHeaderMode('lp');
-      document.body.classList.add('has-sticky');
-      document.title = nm(p) + ' | ALVERO';
-      const pct = discPct(p);
-      return `
-      <section class="lp-hero">
-        <img src="${escapeHtml(p.img)}" alt="${escapeHtml(nm(p))}" />
-        <div class="lp-hero-in">
-          <div class="chips">
-            <span class="chip">${escapeHtml(nm(p))}</span>
-            ${pct ? `<span class="chip solid">${lang === 'ar' ? 'الأكثر طلباً' : 'Most wanted'}</span>` : ''}
-          </div>
-          <div class="lp-hero-mid">
-            <h1>${escapeHtml(lang === 'ar' ? p.lpHeadlineAr : p.lpHeadlineEn)}</h1>
-            <p>${escapeHtml(lang === 'ar' ? p.lpSubAr : p.lpSubEn)}</p>
-            <button class="btn-white-lg" onclick="buyFromLp()">${t('lp_cta')}</button>
-          </div>
-          <div class="lp-hero-price">${money(p.price)}</div>
-        </div>
-      </section>
-
-      <section class="gal">
-        <div class="gal-main"><img src="${escapeHtml(p.img)}" alt="${escapeHtml(nm(p))}" /></div>
-      </section>
-
-      <section class="lp-info">
-        <div class="lp-cat">${escapeHtml(cat(p))}</div>
-        <h1 class="lp-title">${escapeHtml(nm(p))}</h1>
-        <p class="lp-desc">${escapeHtml(lang === 'ar' ? p.descAr : p.descEn)}</p>
-        <div class="lp-price">
-          <b>${money(p.price)}</b>
-          ${p.oldPrice ? `<s>${money(p.oldPrice)}</s><span class="save">${t('save')} ${pct}%</span>` : ''}
-        </div>
-        <div class="stock">${t('in_stock')}: ${p.stock} ${t('piece')}</div>
-
-        <div class="opt-label"><span>${t('color')}: <b id="lpColorName">${escapeHtml(lpState.color)}</b></span></div>
-        <div class="color-opts" id="lpColors">
-          ${p.colors.map(c => `<button class="color-opt ${c === lpState.color ? 'on' : ''}" onclick="pickColor('${escapeHtml(c)}')">
-            ${escapeHtml(c)}<i style="background:${colorHex(c)}"></i></button>`).join('')}
-        </div>
-
-        <div class="opt-label"><span>${t('size')}: <b id="lpSizeName">${escapeHtml(lpState.size)}</b></span>
-          <button onclick="openOv('sizeOv')">${t('size_guide')}</button></div>
-        <div class="size-opts" id="lpSizes">
-          ${p.sizes.map(s => `<button class="size-opt ${s === lpState.size ? 'on' : ''}" onclick="pickSize('${escapeHtml(s)}')">${escapeHtml(s)}</button>`).join('')}
-        </div>
-
-        <button class="buy-lg" onclick="buyFromLp()" ${p.stock <= 0 ? 'disabled' : ''}>${p.stock <= 0 ? t('out_stock') : t('lp_buy')}</button>
-        <div class="note-box">${t('lp_note')}</div>
-      </section>
-
-      <section class="nums">
-        ${p.features.map((f, i) => `<div class="num"><b>0${i + 1}</b><span>${escapeHtml(f)}</span></div>`).join('')}
-      </section>
-
-      ${faqBlock()}
-      ${moreBlock(p.id)}
-
-      <div class="sticky">
-        <div><div class="sp">${t('price_label')}</div><div class="sprice">${money(p.price)}</div></div>
-        <button class="btn-dark" onclick="buyFromLp()" ${p.stock <= 0 ? 'disabled' : ''}>${t('buy')}</button>
-      </div>`;
-    }
-    function pickColor(c) {
-      lpState.color = c;
-      document.getElementById('lpColorName').textContent = c;
-      document.querySelectorAll('#lpColors .color-opt').forEach(b => b.classList.toggle('on', b.textContent.trim().startsWith(c)));
-    }
-    function pickSize(s) {
-      lpState.size = s;
-      const p = db.products.find(x => x.id === lpState.pid);
-      document.querySelectorAll('#lpSizes .size-opt').forEach(b => b.classList.toggle('on', b.textContent.trim() === s));
-      const label = document.getElementById('lpSizeName');
-      if (label && p) label.textContent = s;
-    }
-    function buyFromLp() {
-      const p = db.products.find(x => x.id === lpState.pid) || db.products[0];
-      if (!p || p.stock <= 0) { showToast(t('out_stock')); return; }
-      openOrderModal([{ pid: p.id, color: lpState.color, size: lpState.size, qty: 1 }], 'LP:' + p.slug);
-    }
-    function quickBuy(pid) {
-      const p = db.products.find(x => x.id === pid);
-      if (!p || p.stock <= 0) { showToast(t('out_stock')); return; }
-      openOrderModal([{ pid, color: p.colors[0], size: p.sizes[0], qty: 1 }], 'Storefront');
-    }
-
-    /* ============================================================
-       الطلب — الدفع عند الاستلام
-       ============================================================ */
-    let orderDraft = { name: '', phone: '', gov: Object.keys(GOV_SHIPPING)[0], addr: '', coupon: '' };
-
-    function openOrderModal(items, source) {
-      activeOrderItems = items.map(i => ({ ...i, source: source || 'Storefront' }));
-      orderDraft = { name: '', phone: '', gov: Object.keys(GOV_SHIPPING)[0], addr: '', coupon: '' };
-      renderOrder();
-      closeOv('cartOv');
-      openOv('orderOv');
-    }
-    function startCheckoutFromCart() { if (!cart.length) return; openOrderModal(cart, 'Storefront Cart'); }
-
-    function orderTotals() {
-      let sub = 0;
-      activeOrderItems.forEach(i => { const p = db.products.find(x => x.id === i.pid); if (p) sub += p.price * i.qty; });
-      const ship = sub >= STORE.freeShippingOver ? 0 : (GOV_SHIPPING[orderDraft.gov] || 60);
-      const rate = db.coupons[(orderDraft.coupon || '').trim().toUpperCase()] || 0;
-      const discount = Math.round(sub * rate);
-      return { sub, ship, discount, total: Math.max(0, sub - discount + ship), rate };
-    }
-
-    function renderOrder() {
-      const box = document.getElementById('orderBody');
-      const head = document.getElementById('orderHead');
-      const p0 = db.products.find(x => x.id === activeOrderItems[0]?.pid);
-      head.textContent = activeOrderItems.length === 1 && p0 ? t('direct') + ' – ' + nm(p0) : t('order_title');
-
-      const lines = activeOrderItems.map((item, idx) => {
-        const p = db.products.find(x => x.id === item.pid);
-        if (!p) return '';
-        return `<div class="line">
-          <img src="${escapeHtml(p.img)}" alt="${escapeHtml(nm(p))}" />
-          <div class="li"><b>${escapeHtml(nm(p))}</b><span>${escapeHtml(item.color)} / ${escapeHtml(item.size)}</span><div class="lp">${money(p.price)}</div></div>
-          <div class="qty"><button onclick="orderQty(${idx},1)">+</button><span>${item.qty}</span><button onclick="orderQty(${idx},-1)">−</button></div>
-        </div>`;
-      }).join('');
-
-      const to = orderTotals();
-      box.innerHTML = `${lines}
-        <div style="height:10px"></div>
-        <div class="field"><input id="ordName" placeholder="${t('lbl_name')}" value="${escapeHtml(orderDraft.name)}" oninput="orderDraft.name=this.value" /></div>
-        <div class="field"><input id="ordPhone" type="tel" inputmode="tel" placeholder="${t('lbl_phone')} 01XXXXXXXXX" value="${escapeHtml(orderDraft.phone)}" oninput="orderDraft.phone=this.value" /></div>
-        <div class="field"><select id="ordGov" onchange="orderDraft.gov=this.value;updateOrderTotals()">
-          ${Object.keys(GOV_SHIPPING).map(g => `<option value="${escapeHtml(g)}" ${g === orderDraft.gov ? 'selected' : ''}>${escapeHtml(g)} (${GOV_SHIPPING[g]})</option>`).join('')}
-        </select></div>
-        <div class="field"><textarea id="ordAddr" rows="2" placeholder="${t('lbl_addr')}" oninput="orderDraft.addr=this.value">${escapeHtml(orderDraft.addr)}</textarea></div>
-        <div class="coupon-row">
-          <input id="ordCoupon" placeholder="${t('lbl_coupon')} (ALVERO10 / WELCOME15)" value="${escapeHtml(orderDraft.coupon)}" oninput="orderDraft.coupon=this.value;updateOrderTotals()" />
-          <button onclick="updateOrderTotals();showToast(document.getElementById('ordCoupon').value.trim().toUpperCase() in db.coupons ? '✓' : '✕')">${t('apply')}</button>
-        </div>
-        <div class="sum" id="orderTotals"></div>
-        <button class="confirm-btn" id="orderSubmitBtn" onclick="submitOrder()">${t('confirm')} – ${money(to.total)}</button>`;
-      updateOrderTotals();
-    }
-
-    function orderQty(idx, delta) {
-      const item = activeOrderItems[idx];
-      if (!item) return;
-      item.qty += delta;
-      if (item.qty < 1) item.qty = 1;
-      renderOrder();
-    }
-
-    function updateOrderTotals() {
-      const el = document.getElementById('orderTotals');
-      if (!el) return;
-      const to = orderTotals();
-      el.innerHTML = `<div><span>${t('subtotal')}</span><span>${money(to.sub)}</span></div>
-        ${to.discount ? `<div><span>${t('discount')}${orderDraft.coupon ? ' (' + escapeHtml(orderDraft.coupon.toUpperCase()) + ')' : ''}</span><span>-${money(to.discount)}</span></div>` : ''}
-        <div><span>${t('shipping')}</span><span>${to.ship === 0 ? t('free') : money(to.ship)}</span></div>
-        <div class="tot"><span>${t('total')}</span><span>${money(to.total)}</span></div>`;
-      const btn = document.getElementById('orderSubmitBtn');
-      if (btn) btn.textContent = `${t('confirm')} – ${money(to.total)}`;
-    }
-
-    function buildOrderText(o) {
-      const lines = [];
-      lines.push('طلب جديد من ALVERO');
-      lines.push('رقم الأوردر: ' + o.id);
-      lines.push('الاسم: ' + o.name);
-      lines.push('الموبايل: ' + o.phone);
-      lines.push('المحافظة: ' + o.gov);
-      lines.push('العنوان: ' + o.address);
-      lines.push('القطع:');
-      o.items.forEach(it => {
-        lines.push('- ' + it.nameAr + ' (' + it.color + ' / ' + it.size + ') × ' + it.qty + ' = ' + (it.price * it.qty) + ' ج.م');
-      });
-      lines.push('المجموع: ' + o.subtotal + ' ج.م');
-      if (o.discount) lines.push('الخصم' + (o.coupon ? ' (' + o.coupon + ')' : '') + ': -' + o.discount + ' ج.م');
-      lines.push('الشحن: ' + (o.shipping === 0 ? 'مجاني' : o.shipping + ' ج.م'));
-      lines.push('الإجمالي: ' + o.total + ' ج.م');
-      lines.push('الدفع: عند الاستلام');
-      return lines.join('\n');
-    }
-    function postOrder(o) {
-      if (!STORE.orderEndpoint) return Promise.resolve(false);
-      return fetch(STORE.orderEndpoint, {
-        method: 'POST', mode: 'no-cors',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(o)
-      }).then(() => true).catch(() => false);
-    }
-
-    function submitOrder() {
-      if (isSubmitting) return;
-      const name = (document.getElementById('ordName').value || '').trim();
-      const phone = (document.getElementById('ordPhone').value || '').trim();
-      const gov = document.getElementById('ordGov').value;
-      const address = (document.getElementById('ordAddr').value || '').trim();
-      const coupon = (document.getElementById('ordCoupon').value || '').trim().toUpperCase();
-
-      if (name.length < 3) { showToast(lang === 'ar' ? 'اكتب الاسم بالكامل' : 'Enter your full name'); return; }
-      if (!/^01[0125][0-9]{8}$/.test(phone)) { showToast(lang === 'ar' ? 'رقم الموبايل مش صح — اكتبه بالشكل 01XXXXXXXXX' : 'Phone must look like 01XXXXXXXXX'); return; }
-      if (address.length < 8) { showToast(lang === 'ar' ? 'اكتب العنوان بالتفصيل (الشارع والعمارة)' : 'Enter a detailed address'); return; }
-      if (!activeOrderItems.length) { showToast(lang === 'ar' ? 'السلة فاضية' : 'Bag is empty'); return; }
-
-      const items = [];
-      let subtotal = 0;
-      for (const i of activeOrderItems) {
-        const p = db.products.find(x => x.id === i.pid);
-        if (!p) continue;
-        items.push({ pid: p.id, slug: p.slug, nameAr: p.nameAr, nameEn: p.nameEn, color: i.color, size: i.size, qty: i.qty, price: p.price });
-        subtotal += p.price * i.qty;
-      }
-      if (!items.length) { showToast(lang === 'ar' ? 'المنتجات مش متاحة' : 'Products unavailable'); return; }
-
-      const shipping = subtotal >= STORE.freeShippingOver ? 0 : (GOV_SHIPPING[gov] || 60);
-      const discount = Math.round(subtotal * (db.coupons[coupon] || 0));
-      const source = activeOrderItems[0].source || 'Storefront';
-
-      const order = {
-        id: 'ALV-' + Math.floor(100000 + Math.random() * 900000),
-        createdAt: new Date().toISOString(),
-        createdAtLabel: new Date().toLocaleString('ar-EG'),
-        name, phone, gov, address, coupon, items,
-        subtotal, discount, shipping,
-        total: Math.max(0, subtotal - discount + shipping),
-        source, status: 'pending', sentVia: null
-      };
-
-      isSubmitting = true;
-      const btn = document.getElementById('orderSubmitBtn');
-      if (btn) btn.disabled = true;
-
-      // ١) الطلب بيتحفظ على الجهاز فوراً
-      upsertOrder(order);
-      setPending(order);
-
-      // ٢) لو فيه رابط استقبال
-      if (STORE.orderEndpoint) {
-        postOrder(order).then(ok => {
-          if (ok) { const f = findOrder(order.id); if (f) { f.status = 'sent'; f.sentVia = 'endpoint'; upsertOrder(f); } setPending(null); }
-        });
-      }
-
-      // ٣) واتساب المتجر بالطلب كامل
-      if (hasWhatsApp()) {
-        const win = window.open(waLink(buildOrderText(order)), '_blank');
-        if (win) { order.status = 'sent'; order.sentVia = 'whatsapp'; upsertOrder(order); setPending(null); }
-      }
-
-      cart = []; saveCart(); updateBadges();
-      lastOrder = order;
-      renderPendingBar();
-      showOrderDone(order);
-      isSubmitting = false;
-    }
-
-    function showOrderDone(order) {
-      const box = document.getElementById('orderBody');
-      const head = document.getElementById('orderHead');
-      head.textContent = t('order_no') + ' ' + order.id;
-      const sent = order.status === 'sent';
-      const itemsHtml = order.items.map(i =>
-        `<div style="display:flex;justify-content:space-between;gap:8px;font-size:11.5px;padding:4px 0"><span>${escapeHtml(i.nameAr)} (${escapeHtml(i.color)} / ${escapeHtml(i.size)}) × ${i.qty}</span><span style="white-space:nowrap">${money(i.price * i.qty)}</span></div>`
-      ).join('');
-      box.innerHTML = `
-        <h3 style="font-size:15px;margin-bottom:8px">${sent ? t('done_sent') : t('done_saved')}</h3>
-        <p style="font-size:12px;margin-bottom:4px">${t('order_no')}: <b>${escapeHtml(order.id)}</b></p>
-        <p style="font-size:11.5px;color:var(--muted);margin-bottom:14px">${sent ? t('done_txt_sent') : t('done_txt_saved')}</p>
-        <div class="sum">${itemsHtml}
-          <div class="tot"><span>${t('total')}</span><span>${money(order.total)}</span></div>
-        </div>
-        ${hasWhatsApp() ? `<a class="confirm-btn" style="display:block;text-align:center;margin-bottom:8px" href="${waLink(buildOrderText(order))}" target="_blank" rel="noopener" onclick="markSent('${escapeHtml(order.id)}')">${sent ? t('open_wa') : t('send_wa')}</a>` : ''}
-        <button class="btn-ghost" style="width:100%;padding:12px;margin-bottom:8px" onclick="copyOrderText('${escapeHtml(order.id)}')">${t('copy')}</button>
-        <button class="btn-ghost" style="width:100%;padding:12px" onclick="closeOv('orderOv')">${t('close')}</button>
-        <p style="font-size:11px;color:var(--muted);margin-top:12px">${t('keep_no')}</p>`;
-    }
-
-    function fallbackCopy(text, done) {
-      const ta = document.createElement('textarea');
-      ta.value = text; ta.style.position = 'fixed'; ta.style.opacity = '0';
-      document.body.appendChild(ta); ta.select();
-      try { document.execCommand('copy'); done(); } catch (e) { showToast('...'); }
-      document.body.removeChild(ta);
-    }
-    function copyOrderText(id) {
-      const order = findOrder(id) || lastOrder;
-      if (!order) return;
-      const text = buildOrderText(order);
-      const done = () => showToast('✓');
-      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(done).catch(() => fallbackCopy(text, done));
-      else fallbackCopy(text, done);
-    }
-    function markSent(id) {
-      const o = findOrder(id); if (!o) return;
-      o.status = 'sent'; o.sentVia = o.sentVia || 'whatsapp'; upsertOrder(o);
-      const p = getPending(); if (p && p.id === id) setPending(null);
-      renderPendingBar();
-    }
-    function renderPendingBar() {
-      const bar = document.getElementById('pendingBar');
-      const pending = getPending();
-      if (!pending) { bar.style.display = 'none'; return; }
-      document.getElementById('pendingBarText').textContent = (lang === 'ar' ? 'طلبك ' + pending.id + ' لسه ما اتبعتش للمتجر' : 'Order ' + pending.id + ' has not been sent yet');
-      bar.style.display = 'block';
-    }
-    function resumePending() {
-      const pending = getPending();
-      if (!pending) { renderPendingBar(); return; }
-      lastOrder = pending;
-      openOv('orderOv');
-      showOrderDone(pending);
-    }
-
-    /* ============================================================
-       صفحات أخرى
-       ============================================================ */
-    function renderShop() {
-      setHeaderMode('home');
-      document.body.classList.remove('has-sticky');
-      const cats = [...new Set(db.products.map(p => p.category))];
-      return `<section class="sec">
-        ${secHead(t('nav_shop'), t('new_title'), false)}
-        <div style="display:flex;gap:6px;overflow-x:auto;padding-bottom:12px" id="shopCats">
-          <button class="size-opt on" data-cat="" onclick="filterShop(this,'')">${lang === 'ar' ? 'الكل' : 'All'}</button>
-          ${cats.map(c => `<button class="size-opt" data-cat="${escapeHtml(c)}" onclick="filterShop(this,'${escapeHtml(c)}')">${escapeHtml(c)}</button>`).join('')}
-        </div>
-        <div class="grid2" id="shopGrid">${db.products.map(productCard).join('')}</div>
-      </section>`;
-    }
-    function filterShop(btn, c) {
-      document.querySelectorAll('#shopCats .size-opt').forEach(b => b.classList.remove('on'));
-      btn.classList.add('on');
-      const list = c ? db.products.filter(p => p.category === c) : db.products;
-      document.getElementById('shopGrid').innerHTML = list.map(productCard).join('');
-    }
-
-    function renderTrack() {
-      setHeaderMode('home');
-      document.body.classList.remove('has-sticky');
-      return `<section class="page">
-        <h2>${t('track_title')}</h2>
-        <div style="display:flex;gap:8px;margin-bottom:16px">
-          <input id="trackInput" placeholder="${t('track_ph')}" style="flex:1;padding:12px;border:1px solid var(--line);font:inherit;font-size:12.5px" />
-          <button class="btn-dark" style="padding:0 18px;font-size:12px" onclick="doTrack()">${t('search_btn')}</button>
-        </div>
-        <div id="trackResult"></div>
-      </section>`;
-    }
-    function doTrack() {
-      const id = (document.getElementById('trackInput').value || '').trim().toUpperCase();
-      const box = document.getElementById('trackResult');
-      if (!id) { box.innerHTML = `<p style="color:#B4483C;font-size:12px">${t('track_ph')}</p>`; return; }
-      const o = findOrder(id);
-      if (!o) {
-        box.innerHTML = `<div class="box"><p>${lang === 'ar' ? 'مفيش طلب بالرقم ده على الجهاز ده.' : 'No order with that number on this device.'}</p>
-          <p style="font-size:11.5px;color:var(--muted);margin-top:6px">${lang === 'ar' ? 'لو طلبت من موبايل تاني، ابعت رقم الطلب للمتجر على واتساب.' : 'If you ordered from another phone, send the number to the store on WhatsApp.'}</p>
-          ${hasWhatsApp() ? `<a class="btn-dark" style="display:inline-block;padding:10px 14px;margin-top:12px;font-size:11.5px" href="${waLink('مرحبا، عايز أتابع الطلب رقم ' + id)}" target="_blank" rel="noopener">WhatsApp</a>` : ''}
-        </div>`;
-        return;
-      }
-      const items = o.items.map(i => `<div style="font-size:11.5px;padding:3px 0">${escapeHtml(i.nameAr)} (${escapeHtml(i.color)} / ${escapeHtml(i.size)}) × ${i.qty}</div>`).join('');
-      box.innerHTML = `<div class="box">
-        <b>${t('order_no')}: ${escapeHtml(o.id)}</b><br>
-        ${t('total')}: ${money(o.total)}<br>
-        ${escapeHtml(o.createdAtLabel || '')}
-        <div style="margin-top:10px;border-top:1px solid var(--line);padding-top:10px">${items}</div>
-        ${o.status !== 'sent' ? `<button class="confirm-btn" style="margin-top:14px" onclick="resumePendingOrder('${escapeHtml(o.id)}')">${t('send_wa')}</button>` : ''}
-      </div>`;
-    }
-    function resumePendingOrder(id) {
-      const o = findOrder(id); if (!o) return;
-      lastOrder = o; openOv('orderOv'); showOrderDone(o);
-    }
-
-    function renderContact() {
-      setHeaderMode('home');
-      document.body.classList.remove('has-sticky');
-      const rows = [];
-      if (hasWhatsApp()) rows.push(`<p><b>WhatsApp:</b> <a href="${waLink('مرحبا، عندي استفسار عن منتجات ALVERO')}" target="_blank" rel="noopener" style="color:var(--mocha);text-decoration:underline">${lang === 'ar' ? 'اضغط للمحادثة' : 'Open chat'}</a></p>`);
-      if (STORE.email) rows.push(`<p><b>Email:</b> <a href="mailto:${escapeHtml(STORE.email)}" style="color:var(--mocha);text-decoration:underline">${escapeHtml(STORE.email)}</a></p>`);
-      if (STORE.instagram) rows.push(`<p><b>Instagram:</b> <a href="https://instagram.com/${escapeHtml(STORE.instagram)}" target="_blank" rel="noopener" style="color:var(--mocha);text-decoration:underline">@${escapeHtml(STORE.instagram)}</a></p>`);
-      rows.push(`<p><b>${lang === 'ar' ? 'المكان' : 'Location'}:</b> ${escapeHtml(lang === 'ar' ? STORE.cityAr : STORE.cityEn)}</p>`);
-      return `<section class="page">
-        <h2>${t('contact_title')}</h2>
-        <div class="box">${rows.join('')}
-          <p style="margin-top:12px;font-size:11.5px;color:var(--muted)">${t('foot_pol')}</p>
-        </div>
-      </section>`;
-    }
-
-    function renderAdmin() {
-      setHeaderMode('home');
-      document.body.classList.remove('has-sticky');
-      if (sessionStorage.getItem('alvero_admin_ok') !== '1') {
-        return `<section class="page" style="max-width:420px">
-          <h2>${t('admin_title')}</h2>
-          <div class="box">
-            <div class="field"><input type="password" id="adminPinInput" placeholder="${lang === 'ar' ? 'كلمة المرور' : 'Password'}" /></div>
-            <button class="confirm-btn" onclick="loginAdmin()">${lang === 'ar' ? 'دخول' : 'Sign in'}</button>
-          </div>
-        </section>`;
-      }
-      const orders = getOrders();
-      const rows = db.products.map(p => `<tr><td>${escapeHtml(p.nameAr)}</td><td>${p.price}</td><td>${p.stock}</td>
-        <td><a href="#lp/${p.slug}" style="color:var(--mocha)">LP</a></td></tr>`).join('');
-      const orderRows = orders.map(o => `<tr><td>${escapeHtml(o.id)}</td><td>${escapeHtml(o.name)}</td><td>${escapeHtml(o.phone)}</td><td>${o.total}</td><td>${o.status === 'sent' ? '✓' : '—'}</td></tr>`).join('') || `<tr><td colspan="5">—</td></tr>`;
-      return `<section class="page" style="max-width:900px">
-        <h2>${t('admin_title')}</h2>
-        <p style="font-size:11.5px;color:var(--muted);margin-bottom:14px">${lang === 'ar' ? 'الطلبات اللي تحت دي اللي اتعملت من المتصفح ده بس. الطلبات الحقيقية بتوصل على واتساب المتجر.' : 'Orders below are only from this browser. Real orders arrive on the store WhatsApp.'}</p>
-        <h3 style="font-size:13px;margin:14px 0 8px">${lang === 'ar' ? 'المنتجات' : 'Products'}</h3>
-        <div style="overflow-x:auto"><table><thead><tr><th>${lang === 'ar' ? 'المنتج' : 'Product'}</th><th>${t('price_label')}</th><th>${lang === 'ar' ? 'المخزون' : 'Stock'}</th><th>LP</th></tr></thead><tbody>${rows}</tbody></table></div>
-        <h3 style="font-size:13px;margin:18px 0 8px">${lang === 'ar' ? 'الطلبات' : 'Orders'} (${orders.length})</h3>
-        <div style="overflow-x:auto"><table><thead><tr><th>#</th><th>${lang === 'ar' ? 'العميل' : 'Customer'}</th><th>${lang === 'ar' ? 'الهاتف' : 'Phone'}</th><th>${t('total')}</th><th>✓</th></tr></thead><tbody>${orderRows}</tbody></table></div>
-        <div style="display:flex;gap:8px;margin-top:14px">
-          <button class="btn-ghost" style="padding:9px 12px;font-size:11px" onclick="downloadText('sitemap.xml', generateSitemap())">sitemap.xml</button>
-          <button class="btn-ghost" style="padding:9px 12px;font-size:11px" onclick="sessionStorage.removeItem('alvero_admin_ok');router()">${lang === 'ar' ? 'خروج' : 'Sign out'}</button>
-        </div>
-      </section>`;
-    }
-    function loginAdmin() {
-      const val = document.getElementById('adminPinInput').value;
-      if (val === ADMIN_PIN) { sessionStorage.setItem('alvero_admin_ok', '1'); router(); }
-      else showToast(lang === 'ar' ? 'كلمة المرور غير صحيحة' : 'Wrong password');
-    }
-    function generateSitemap() {
-      const base = location.origin + location.pathname;
-      return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n  <url><loc>${base}</loc></url>\n` +
-        db.products.map(p => `  <url><loc>${base}#lp/${p.slug}</loc></url>`).join('\n') + '\n</urlset>';
-    }
-    function downloadText(name, content) {
-      const a = document.createElement('a');
-      a.href = URL.createObjectURL(new Blob([content], { type: 'text/plain' }));
-      a.download = name; a.click();
-    }
-
-    /* ============================================================
-       الراوتر
-       ============================================================ */
-    function router() {
-      const hash = location.hash || '#home';
-      const app = document.getElementById('app');
-      updateBadges();
-      renderPendingBar();
-      if (hash.startsWith('#lp/')) {
-        app.innerHTML = renderLp(hash.slice(4));
-        watchFooterBar();
-        window.scrollTo(0, 0);
-        return;
-      }
-      document.body.classList.remove('has-sticky');
-      if (hash === '#shop') { app.innerHTML = renderShop(); document.title = t('nav_shop') + ' | ALVERO'; }
-      else if (hash === '#track') { app.innerHTML = renderTrack(); document.title = t('track_title') + ' | ALVERO'; }
-      else if (hash === '#contact') { app.innerHTML = renderContact(); document.title = t('contact_title') + ' | ALVERO'; }
-      else if (hash === '#admin') { app.innerHTML = renderAdmin(); document.title = t('admin_title') + ' | ALVERO'; }
-      else { app.innerHTML = renderHome(); document.title = 'ALVERO — ' + (lang === 'ar' ? 'أزياء رجالية أوروبية عصرية' : 'Modern European Menswear'); }
-      watchFooterBar();
-      if (hash.startsWith('#home-')) {
-        const id = hash.slice(1);
-        const el = document.getElementById(id);
-        if (el) { setTimeout(() => el.scrollIntoView({ behavior: 'smooth', block: 'start' }), 60); return; }
-      }
-      window.scrollTo(0, 0);
-    }
-
-    /* شريط الشراء السفلي يختفي لما الفوتر يبان، عشان ما يغطيش أي نص */
-    let footerObs = null;
-    function watchFooterBar() {
-      const bar = document.querySelector('.sticky');
-      const foot = document.querySelector('footer');
-      if (footerObs) { footerObs.disconnect(); footerObs = null; }
-      if (!bar || !foot) return;
-      if (!('IntersectionObserver' in window)) return;
-      footerObs = new IntersectionObserver(entries => {
-        const shown = entries[0].isIntersecting;
-        bar.classList.toggle('is-hidden', shown);
-        document.body.classList.toggle('no-sticky', shown);
-      }, { threshold: 0 });
-      footerObs.observe(foot);
-    }
-    window.addEventListener('resize', () => { const b = document.querySelector('.sticky'); if (b) watchFooterBar(); });
-
-    window.addEventListener('hashchange', router);
-    renderStaticTexts();
-    router();
-    updateBadges();
-
-  </script>
+</footer>
+<a class="fab-wa" href="https://wa.me/201279459226" target="_blank" rel="noopener" aria-label="كلّمنا على واتساب"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 11.6a8.4 8.4 0 0 1-12.3 7.4L3.5 20.5l1.5-4.6A8.4 8.4 0 1 1 20.5 11.6Z"/><path d="M8.6 8.7c.3-.6.6-.6.9-.6h.6c.2 0 .4 0 .6.5l.7 1.7c.1.2 0 .4-.1.6l-.4.5c-.1.1-.3.3-.1.6.4.7 1 1.3 1.7 1.7.3.2.4 0 .6-.1l.5-.5c.1-.2.3-.2.5-.1l1.7.8c.2.1.4.2.4.4 0 .3 0 .9-.3 1.3-.3.4-.9.8-1.6.8-1.2 0-2.9-.8-4.1-2s-2-2.9-2-4.1c0-.7.3-1.3.7-1.6Z" fill="currentColor" stroke="none"/></svg></a>
+<button class="to-top" id="toTop" aria-label="الرجوع لأعلى"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M6 11l6-6 6 6"/></svg></button>
+<script src="site.js" defer></script>
 </body>
 </html>

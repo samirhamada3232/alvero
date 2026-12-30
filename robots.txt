@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://samirhamada3232.github.io/alvero/sitemap.xml
