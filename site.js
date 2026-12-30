@@ -85,7 +85,8 @@ function initProduct() {
 
   var form = $('#orderForm'); if (!form) return;
 
-  var state = { size: '', qty: 1, coupon: '' };
+  /* المقاس الافتراضي L زي ما هو معلّم في الصفحة */
+  var state = { size: 'L', qty: 1, coupon: '' };
   var sizeWrap = $('#sizes');
   var qtyEl = $('#qtyVal');
   var sumEl = $('#sum');
