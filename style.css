@@ -42,27 +42,23 @@ button, input, select, textarea { font-family: inherit; }
 .top-bar {
   background: var(--primary);
   color: var(--white);
-  font-size: 10px;
-  padding: 4px 8px;
+  font-size: 12px;
+  padding: 7px 12px;
   display: flex;
   justify-content: center;
-  flex-wrap: nowrap;
-  gap: 4px 12px;
+  flex-wrap: wrap;
+  gap: 8px 18px;
   text-align: center;
-  white-space: nowrap;
-  overflow: hidden;
 }
-.top-bar span:nth-child(1),
-.top-bar span:nth-child(2) { display: none; }
 .header-main {
   max-width: 1240px;
   margin: 0 auto;
-  padding: 6px 10px;
+  padding: 10px 14px;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 8px;
-  flex-wrap: nowrap;
+  gap: 12px;
+  flex-wrap: wrap;
 }
 .logo {
   display: flex;
@@ -72,63 +68,62 @@ button, input, select, textarea { font-family: inherit; }
 }
 .logo-title {
   font-family: 'Playfair Display', serif;
-  font-size: 17px;
+  font-size: 24px;
   font-weight: 700;
-  letter-spacing: 0.16em;
+  letter-spacing: 0.24em;
   color: var(--primary);
 }
 .logo-sub {
-  font-size: 6.5px;
-  letter-spacing: 0.2em;
+  font-size: 9px;
+  letter-spacing: 0.28em;
   color: var(--muted);
-  margin-top: 1px;
+  margin-top: 2px;
 }
 .search-wrap {
   flex: 1;
-  min-width: 0;
+  min-width: 180px;
   max-width: 440px;
   position: relative;
 }
 .search-wrap input {
   width: 100%;
-  padding: 6px 11px;
+  padding: 9px 14px;
   border: 1px solid var(--border);
   border-radius: 999px;
   background: var(--white);
-  font-size: 11.5px;
+  font-size: 13px;
   outline: none;
 }
 .search-wrap input:focus { border-color: var(--gold); }
 .header-actions {
   display: flex;
   align-items: center;
-  gap: 5px;
+  gap: 10px;
 }
 .icon-btn {
   background: var(--white);
   border: 1px solid var(--border);
   color: var(--primary);
   border-radius: 50%;
-  width: 27px;
-  height: 27px;
+  width: 38px;
+  height: 38px;
   display: inline-flex;
   align-items: center;
   justify-content: center;
   cursor: pointer;
   position: relative;
-  font-size: 11px;
-  flex: 0 0 auto;
+  font-size: 15px;
 }
 .badge {
   position: absolute;
-  top: -3px;
-  left: -3px;
+  top: -5px;
+  left: -5px;
   background: var(--gold);
   color: var(--primary);
-  font-size: 8px;
+  font-size: 10px;
   font-weight: 700;
-  width: 14px;
-  height: 14px;
+  width: 18px;
+  height: 18px;
   border-radius: 50%;
   display: flex;
   align-items: center;
@@ -142,8 +137,8 @@ button, input, select, textarea { font-family: inherit; }
   max-width: 1240px;
   margin: 0 auto;
   display: flex;
-  gap: 4px;
-  padding: 4px 10px;
+  gap: 6px;
+  padding: 8px 14px;
   overflow-x: auto;
   list-style: none;
   scrollbar-width: none;
@@ -151,9 +146,9 @@ button, input, select, textarea { font-family: inherit; }
 .nav-list::-webkit-scrollbar { display: none; }
 .nav-list a {
   white-space: nowrap;
-  padding: 3px 10px;
+  padding: 6px 14px;
   border-radius: 999px;
-  font-size: 11.5px;
+  font-size: 13px;
   font-weight: 600;
   color: var(--primary);
   transition: 0.2s;
@@ -693,18 +688,6 @@ button, input, select, textarea { font-family: inherit; }
 
 /* Responsive Desktop */
 @media (min-width: 768px) {
-  .top-bar { font-size: 12px; padding: 7px 12px; gap: 8px 18px; flex-wrap: wrap; white-space: normal; }
-  .top-bar span:nth-child(1), .top-bar span:nth-child(2) { display: inline; }
-  .header-main { padding: 10px 14px; gap: 12px; flex-wrap: wrap; }
-  .logo-title { font-size: 24px; letter-spacing: 0.24em; }
-  .logo-sub { font-size: 9px; letter-spacing: 0.28em; margin-top: 2px; }
-  .search-wrap { min-width: 180px; }
-  .search-wrap input { padding: 9px 14px; font-size: 13px; }
-  .header-actions { gap: 10px; }
-  .icon-btn { width: 38px; height: 38px; font-size: 15px; }
-  .badge { font-size: 10px; width: 18px; height: 18px; top: -5px; left: -5px; }
-  .nav-list { padding: 8px 14px; gap: 6px; }
-  .nav-list a { padding: 6px 14px; font-size: 13px; }
   .hero-media { height: 220px; background: linear-gradient(90deg, #0A0F04 0%, #0F1606 100%); }
   .hero-overlay { right: 262px; left: 24px; }
   .hero-eyebrow { font-size: 8.5px; letter-spacing: 0.22em; margin-bottom: 3px; }
