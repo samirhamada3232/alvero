@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>الشروط والأحكام | ALVERO</title>
+  <meta name="description" content="الشروط والأحكام">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%231E2919'/%3E%3Ctext x='32' y='46' font-family='Georgia,serif' font-size='38' fill='%23C9A96A' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <div class="top-banner">
+    <div class="wrap banner-inner">
+      <span class="banner-tag">عرض الشتاء</span>
+      <p>خصومات تصل إلى 50% + شحن مجاني للطلبات فوق 2500 ج.م</p>
+      <a href="index.html#products" class="banner-link">تسوق العروض</a>
+    </div>
+  </div>
+  <header class="site-header" id="siteHeader">
+    <div class="wrap header-main">
+      <a class="logo" href="index.html">
+        <span class="logo-title">ALVERO</span>
+        <span class="logo-sub">MEN'S FASHION</span>
+      </a>
+      <div class="search-wrap">
+        <input type="search" id="searchInput" placeholder="ابحث عن منتجك المفضل..." aria-label="بحث">
+      </div>
+      <div class="header-actions">
+        <button class="icon-btn" type="button" onclick="openModal('account')" aria-label="حسابي">👤</button>
+        <button class="icon-btn" type="button" onclick="openModal('wish')" aria-label="المفضلة">♥<span class="badge" id="wishCount">0</span></button>
+        <button class="icon-btn" type="button" onclick="openModal('cart')" aria-label="السلة">🛒<span class="badge" id="cartCount">0</span></button>
+      </div>
+    </div>
+    <nav class="nav-bar" aria-label="القائمة الرئيسية">
+      <div class="wrap nav-scroll">
+        <a href="index.html">الرئيسية</a>
+        <a href="index.html#products">الملابس</a>
+        <a href="index.html#categories">الأقسام</a>
+        <a href="index.html#sale">الخصومات</a>
+        <a href="index.html#products">الأكثر مبيعاً</a>
+        <a href="index.html#about">من نحن</a>
+        <a href="https://wa.me/201501089151" target="_blank" rel="noopener">تواصل معنا</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="page">
+    <div class="wrap">
+      <nav class="crumbs" aria-label="مسار التصفح">
+        <a href="index.html">الرئيسية</a><span>/</span><span class="crumb-now">الشروط والأحكام</span>
+      </nav>
+      <article class="policy-card">
+        <span class="eyebrow">السياسات</span>
+        <h1>الشروط والأحكام</h1>
+        
+      <p>باستخدامك لمتجر ALVERO وإتمام الطلب، فإنك توافق على تقديم بيانات صحيحة ومكتملة لتسليم الشحنة بنجاح.</p>
+      <p>الأسعار المعروضة بالجنيه المصري وتشمل العروض الحالية المعلنة على صفحة المنتج.</p>
+        <a href="index.html" class="btn btn-primary">العودة للرئيسية</a>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div>
+        <span class="footer-logo">ALVERO</span>
+        <span class="footer-sub">MEN'S FASHION</span>
+        <p>أزياء رجالي عصرية بخامات مريحة وتفاصيل أنيقة.</p>
+      </div>
+      <div>
+        <h4>روابط سريعة</h4>
+        <ul>
+          <li><a href="index.html">الرئيسية</a></li>
+          <li><a href="index.html#products">المنتجات</a></li>
+          <li><a href="index.html#about">من نحن</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>السياسات</h4>
+        <ul>
+          <li><a href="return.html">سياسة الإرجاع والاستبدال</a></li>
+          <li><a href="privacy.html">سياسة الخصوصية</a></li>
+          <li><a href="terms.html">الشروط والأحكام</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>تواصل معنا</h4>
+        <ul>
+          <li><a href="https://wa.me/201501089151" target="_blank" rel="noopener">واتساب: 201501089151</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">© ALVERO — MEN'S FASHION</div>
+  </footer>
+
+  <div class="modal-backdrop" id="appModal">
+    <div class="modal-box">
+      <div class="modal-head">
+        <h3 id="modalTitle"></h3>
+        <button type="button" onclick="closeModal()" aria-label="إغلاق">×</button>
+      </div>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
