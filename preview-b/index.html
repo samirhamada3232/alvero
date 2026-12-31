@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ALVERO — MEN'S FASHION | متجر ملابس رجالي</title>
+  <meta name="description" content="متجر ALVERO للملابس الرجالي - هوديز ميلتون قطن بخامات عالية وشحن سريع لجميع محافظات مصر.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%231E2919'/%3E%3Ctext x='32' y='46' font-family='Georgia,serif' font-size='38' fill='%23C9A96A' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <div class="top-banner">
+    <div class="wrap banner-inner">
+      <span class="banner-tag">عرض الشتاء</span>
+      <p>خصومات تصل إلى 50% + شحن مجاني للطلبات فوق 2500 ج.م</p>
+      <a href="index.html#products" class="banner-link">تسوق العروض</a>
+    </div>
+  </div>
+  <header class="site-header" id="siteHeader">
+    <div class="wrap header-main">
+      <a class="logo" href="index.html">
+        <span class="logo-title">ALVERO</span>
+        <span class="logo-sub">MEN'S FASHION</span>
+      </a>
+      <div class="search-wrap">
+        <input type="search" id="searchInput" placeholder="ابحث عن منتجك المفضل..." aria-label="بحث">
+      </div>
+      <div class="header-actions">
+        <button class="icon-btn" type="button" onclick="openModal('account')" aria-label="حسابي">👤</button>
+        <button class="icon-btn" type="button" onclick="openModal('wish')" aria-label="المفضلة">♥<span class="badge" id="wishCount">0</span></button>
+        <button class="icon-btn" type="button" onclick="openModal('cart')" aria-label="السلة">🛒<span class="badge" id="cartCount">0</span></button>
+      </div>
+    </div>
+    <nav class="nav-bar" aria-label="القائمة الرئيسية">
+      <div class="wrap nav-scroll">
+        <a href="index.html" class="active">الرئيسية</a>
+        <a href="index.html#products">الملابس</a>
+        <a href="index.html#categories">الأقسام</a>
+        <a href="index.html#sale">الخصومات</a>
+        <a href="index.html#products">الأكثر مبيعاً</a>
+        <a href="index.html#about">من نحن</a>
+        <a href="https://wa.me/201501089151" target="_blank" rel="noopener">تواصل معنا</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap hero-card">
+        <div class="hero-copy">
+          <span class="pill">وصل حديثاً</span>
+          <h1>مش هدوم.. دي شخصيتك.</h1>
+          <p>هوديز ميلتون قطن تقيل، تستلمها قبل ما تدفع.</p>
+          <div class="hero-cta">
+            <a href="#products" class="btn btn-primary">تسوق الآن</a>
+            <a href="#sale" class="btn btn-outline">شوف العروض</a>
+          </div>
+          <div class="hero-mini">
+            <span>الدفع عند الاستلام</span>
+            <span>شحن سريع</span>
+            <span>استبدال سهل</span>
+          </div>
+        </div>
+        <div class="hero-media">
+          <picture>
+            <source media="(min-width: 768px)" srcset="images/hero-2-desktop.jpg">
+            <img src="images/hero-2-mobile.jpg" alt="هودي Tommy Hilfiger ميلتون قطن — ALVERO" width="900" height="409">
+          </picture>
+        </div>
+      </div>
+    </section>
+
+    <section class="trust-strip">
+      <div class="wrap trust-grid">
+        <div class="trust-card">
+          <span class="trust-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h11v9H3z"/><path d="M14 10h4l3 3v3h-7z"/><circle cx="7" cy="18" r="1.8"/><circle cx="17.5" cy="18" r="1.8"/></svg></span>
+          <div><strong>شحن سريع</strong><span>لجميع المحافظات</span></div>
+        </div>
+        <div class="trust-card">
+          <span class="trust-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="6" width="19" height="12" rx="2"/><circle cx="12" cy="12" r="3"/></svg></span>
+          <div><strong>الدفع عند الاستلام</strong><span>بعد معاينة الطلب</span></div>
+        </div>
+        <div class="trust-card">
+          <span class="trust-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h12l-3-3"/><path d="M20 16H8l3 3"/></svg></span>
+          <div><strong>استبدال سهل</strong><span>حسب سياسة الاستبدال</span></div>
+        </div>
+        <div class="trust-card">
+          <span class="trust-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v16H4z"/><path d="M8 4v16M16 4v16M4 12h16"/></svg></span>
+          <div><strong>خامة ميلتون قطن</strong><span>ثقيلة ومريحة</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="categories">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 class="section-title">تصفح الأقسام</h2>
+          <a href="#products" class="section-link">كل المنتجات</a>
+        </div>
+        <div class="cat-row">
+          <a class="cat-card" href="#products">
+            <span class="cat-img"><img src="images/prod-ck.jpg" alt="سويت شيرت" loading="lazy" width="800" height="1066"></span>
+            <span class="cat-name">سويت شيرت</span>
+          </a>
+          <a class="cat-card" href="#products">
+            <span class="cat-img"><img src="images/prod-polo.jpg" alt="بولو شيرت" loading="lazy" width="800" height="1066"></span>
+            <span class="cat-name">بولو شيرت</span>
+          </a>
+          <a class="cat-card" href="#products">
+            <span class="cat-img"><img src="images/hoodie-4.jpg" alt="بنطونات" loading="lazy" width="800" height="1066"></span>
+            <span class="cat-name">بنطونات</span>
+          </a>
+          <a class="cat-card" href="#products">
+            <span class="cat-img"><img src="images/prod-lv.jpg" alt="قمصان" loading="lazy" width="800" height="1066"></span>
+            <span class="cat-name">قمصان</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="products">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 class="section-title">أحدث الهوديز</h2>
+          <span class="section-note">8 موديلات · مقاسات M إلى XXL</span>
+        </div>
+        <div class="products-grid" id="productsGrid"></div>
+      </div>
+    </section>
+
+    <section class="section" id="sale">
+      <div class="wrap banners-grid">
+        <div class="promo promo-sale">
+          <span class="promo-tag">SALE</span>
+          <h3>خصومات تصل إلى 50%</h3>
+          <p>على مجموعة الهوديز الشتوية</p>
+          <a href="#products" class="btn btn-light">تسوق العروض</a>
+        </div>
+        <div class="promo promo-new">
+          <span class="promo-tag">MEN'S FASHION</span>
+          <h3>New Collection</h3>
+          <p>خامة ميلتون قطن — شحن لكل المحافظات</p>
+          <a href="#products" class="btn btn-primary">اكتشف المجموعة</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="wrap about-card">
+        <h2 class="section-title">عن ALVERO</h2>
+        <p>أزياء رجالي عصرية بخامات مريحة وتفاصيل أنيقة. كل الهوديز من خامة ميلتون قطن ثقيلة ومريحة، مناسبة لفصل الشتاء والخروج اليومي، والشحن لكل محافظات مصر مع الدفع عند الاستلام.</p>
+      </div>
+    </section>
+
+    <section class="section" id="faq">
+      <div class="wrap">
+        <div class="section-head"><h2 class="section-title">الأسئلة الشائعة</h2></div>
+        <div class="faq-list">
+          <div class="faq-item">
+            <button class="faq-q" type="button">ما هي خامة الهوديز؟ <span class="faq-sign">+</span></button>
+            <div class="faq-a">جميع الهوديز من خامة ميلتون قطن ثقيلة ومريحة ومناسبة لفصل الشتاء.</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" type="button">كيف يتم الدفع؟ <span class="faq-sign">+</span></button>
+            <div class="faq-a">الدفع عند الاستلام بعد معاينة الطلب، مع إمكانية استخدام أكواد الخصم ALVERO10 و WELCOME15.</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" type="button">كم تكلفة الشحن؟ <span class="faq-sign">+</span></button>
+            <div class="faq-a">القاهرة والجيزة 60 ج.م، الإسكندرية 70 ج.م، الدلتا ومدن القناة 80 ج.م، الصعيد والبحر الأحمر 95 ج.م، ومجاني للطلبات فوق 2500 ج.م.</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" type="button">هل يمكن الاستبدال أو الإرجاع؟ <span class="faq-sign">+</span></button>
+            <div class="faq-a">نعم، يمكنك مراجعة تفاصيل سياسة الاستبدال والإرجاع في صفحة السياسات بأسفل الموقع.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div>
+        <span class="footer-logo">ALVERO</span>
+        <span class="footer-sub">MEN'S FASHION</span>
+        <p>أزياء رجالي عصرية بخامات مريحة وتفاصيل أنيقة.</p>
+      </div>
+      <div>
+        <h4>روابط سريعة</h4>
+        <ul>
+          <li><a href="index.html">الرئيسية</a></li>
+          <li><a href="index.html#products">المنتجات</a></li>
+          <li><a href="index.html#about">من نحن</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>السياسات</h4>
+        <ul>
+          <li><a href="return.html">سياسة الإرجاع والاستبدال</a></li>
+          <li><a href="privacy.html">سياسة الخصوصية</a></li>
+          <li><a href="terms.html">الشروط والأحكام</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>تواصل معنا</h4>
+        <ul>
+          <li><a href="https://wa.me/201501089151" target="_blank" rel="noopener">واتساب: 201501089151</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">© ALVERO — MEN'S FASHION</div>
+  </footer>
+
+  <div class="modal-backdrop" id="appModal">
+    <div class="modal-box">
+      <div class="modal-head">
+        <h3 id="modalTitle"></h3>
+        <button type="button" onclick="closeModal()" aria-label="إغلاق">×</button>
+      </div>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
