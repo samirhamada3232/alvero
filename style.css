@@ -218,8 +218,8 @@ button, input, select, textarea { font-family: inherit; }
   position: absolute;
   top: 0;
   bottom: 0;
-  right: 212px;
-  left: 10px;
+  right: 236px;
+  left: 8px;
   z-index: 2;
   display: flex;
   flex-direction: column;
@@ -231,28 +231,28 @@ button, input, select, textarea { font-family: inherit; }
 .hero-eyebrow {
   display: block;
   font-family: 'Playfair Display', serif;
-  letter-spacing: 0.18em;
-  font-size: 6.5px;
+  letter-spacing: 0.16em;
+  font-size: 6px;
   color: var(--gold);
   margin-bottom: 2px;
 }
 .hero-overlay .hero-h1 {
-  font-size: clamp(13.5px, 3.6vw, 16px);
-  line-height: 1.22;
+  font-size: clamp(12.5px, 3.4vw, 15px);
+  line-height: 1.24;
   text-wrap: balance;
   color: #F7F0E6;
   margin: 0 0 2px;
 }
 .hero-overlay .hero-sub {
-  font-size: clamp(8.8px, 2.4vw, 10px);
-  line-height: 1.4;
+  font-size: clamp(8.4px, 2.3vw, 9.5px);
+  line-height: 1.42;
   text-wrap: balance;
   color: rgba(247, 240, 230, 0.92);
   margin: 0 0 5px;
 }
 .hero-overlay .btn {
-  padding: 3px 11px;
-  font-size: 9.5px;
+  padding: 3px 9px;
+  font-size: 9px;
   border-radius: 6px;
 }
 
@@ -707,6 +707,6 @@ button, input, select, textarea { font-family: inherit; }
 }
 
 @media (max-width: 350px) {
-  .hero-media { height: 160px; }
-  .hero-overlay { right: 190px; }
+  .hero-media { height: 152px; }
+  .hero-overlay { right: 196px; }
 }
